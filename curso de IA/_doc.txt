@@ -1,0 +1,4067 @@
+CAJA NEGRA 
+el proyecto educativo es un curso que te enseña IA desde cero hasta experto, usa de forma 
+metologica usando excel como herramienta para aprender. En pocas palabras te enseña las 
+bases de IA antes de aprender a progrmar, el curso va a ser mecanico, grafico y 
+metodologico 
+ 
+ 
+Aquí tienes la definición estratégica para tu curso, diseñada para convertir esa propuesta 
+visual y sin código en un producto educativo gratuito de altísimo impacto y retención: 
+ 
+--- 
+ 
+### 1. Perfil del Alumno Ideal (Avatar) y el Problema Urgente 
+ 
+**Perfil demográfico y psicográfico:** 
+ 
+* **Quién es:** Estudiantes universitarios (de carreras no técnicas o en primeros 
+semestres), autodidactas, profesionales de áreas administrativas/creativas y entusiastas de 
+la tecnología de 18 a 32 años. 
+* **Nivel técnico actual:** No saben programar en Python ni R, les intimidan las ecuaciones 
+llenas de símbolos griegos ($\sum, \nabla, \theta$), pero tienen nociones básicas de cómo 
+abrir Excel y hacer operaciones simples. 
+* **Motivación:** Quieren entender cómo funciona la Inteligencia Artificial "por dentro" para 
+no quedarse atrás profesionalmente, o como paso previo antes de enfrentarse a cursos 
+duros de programación y ciencia de datos. 
+ 
+**El problema urgente que resuelve (La "Pared de Cristal"):** 
+Casi todos los cursos de IA caen en uno de dos extremos: o son **demasiado 
+superficiales** (solo enseñan a escribir *prompts* en ChatGPT sin explicar nada técnico), o 
+son **brutalmente abstractos** (te lanzan directamente a escribir líneas de código en Python 
+con TensorFlow/PyTorch o a leer demostraciones de cálculo multivariable). 
+ 
+* **El dolor real:** El alumno siente que la IA es una "caja negra" mágica e inaccesible. 
+Fracasa al intentar aprender a programar IA porque **intenta aprender el lenguaje de 
+programación y la lógica matemática de los algoritmos al mismo tiempo**, colapsando 
+cognitivamente antes de entender qué está pasando realmente con los datos. 
+ 
+--- 
+ 
+### 2. Promesa Clara de Transformación 
+ 
+> *"Domina la lógica matemática y visual detrás de la Inteligencia Artificial —desde una 
+simple regresión lineal hasta el entrenamiento y retropropagación de una red neuronal— 
+construyéndolo todo paso a paso en Excel, sin escribir una sola línea de código y sin 
+necesidad de saber matemáticas avanzadas."* 
+ 
+**Lo que logrará concretamente al terminar:** 
+ 
+
+1. **Ver las matemáticas en movimiento:** Cambiará fórmulas abstractas por celdas 
+interactivas donde podrá modificar un peso o un sesgo y ver en tiempo real cómo se ajusta 
+una curva o aprende una neurona. 
+2. **Desmitificar la "caja negra":** Entenderá mecánicamente qué son el descenso del 
+gradiente, las funciones de activación, la función de pérdida y la retropropagación 
+(*backpropagation*). 
+3. **Estar listo para el código:** Cuando decida dar el salto a Python o R, ya sabrá 
+exactamente qué hace cada librería por debajo, reduciendo su curva de aprendizaje a la 
+mitad. 
+ 
+--- 
+ 
+### 3. Opciones de Títulos Atractivos 
+ 
+Como el curso es **gratuito pero de calidad premium**, el título debe comunicar **claridad 
+absoluta, cero barreras de entrada y profundidad real** (que no parezca un cursito básico 
+de herramientas de IA). Aquí tienes 3 ángulos distintos: 
+ 
+* **Opción 1: Enfoque en desmitificar la "caja negra" (Curiosidad + Autoridad)** 
+* **Título:** *IA sin Caja Negra: Entiende las Redes Neuronales desde Cero usando solo 
+Excel* 
+* **Subtítulo:** *El camino visual, mecánico y paso a paso para dominar la matemática de la 
+Inteligencia Artificial antes de escribir tu primera línea de código.* 
+ 
+ 
+* **Opción 2: Enfoque directo en el método "cero código / cero miedo" (Accesibilidad)** 
+* **Título:** *Inteligencia Artificial a Mano: De Cero a Redes Neuronales en Excel* 
+* **Subtítulo:** *Aprende visualmente cómo piensan y aprenden los algoritmos —desde 
+regresiones hasta retropropagación— con simulaciones interactivas y sin saber programar.* 
+ 
+ 
+* **Opción 3: Enfoque tipo "puente" hacia el mundo técnico (Pragmático)** 
+* **Título:** *Antes del Código: Fundamentos Visuales y Matemáticos de la IA con Excel* 
+* **Subtítulo:** *Domina la lógica real detrás del Machine Learning y el Deep Learning de 
+forma gráfica e intuitiva, sin fórmulas imposibles ni programación.* 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+BLOQUE I: EL NÚCLEO MECÁNICO EN 
+EXCEL (SIN CÓDIGO) 
+Nivel 0: Preparación, Lógica y Excel como Laboratorio 
+Objetivo del nivel: Nivelar el manejo de hojas de cálculo, introducir el pensamiento 
+algorítmico y diferenciar reglas fijas de aprendizaje. 
+ 
+Módulo 0.1: Fundamentos del Aprendizaje Automatizado 
+Lección 0.1.1: Historia y evolución de la IA 
+●​ Este recorrido resume cómo pasamos de los cálculos manuales y la estadística 
+clásica del siglo XIX a las primeras neuronas artificiales y los modelos actuales. 
+Comprenderás la línea de tiempo esencial de la IA sin abrumarte con fechas 
+irrelevantes. Te ayudará a situar cada técnica dentro de una historia lógica y 
+continua. 
+●​ De la estadística y el cálculo clásico (siglo XIX) al perceptrón y los sistemas 
+modernos. 
+●​ Cómo evolucionó la forma en que las máquinas procesan patrones y toman 
+decisiones. 
+●​ Material de apoyo: Línea de tiempo histórica del aprendizaje automatizado. 
+Lección 0.1.2: Algoritmo vs. Modelo 
+●​ Esta lección aclara la diferencia práctica entre programar reglas fijas a mano y 
+entrenar un modelo que ajusta parámetros a partir de ejemplos. Verás por qué las 
+condiciones tradicionales tienen límites ante datos complejos. Sentarás la base 
+conceptual para entender qué significa que una máquina "aprenda". 
+●​ Reglas explícitas (como SI / IF) frente a modelos que aprenden ajustando valores 
+desde los datos. 
+●​ Cuándo basta una regla programada y cuándo conviene entrenar un modelo. 
+●​ Material de apoyo: Tabla comparativa (Reglas fijas vs. Ajuste por datos). 
+Lección 0.1.3: Por qué aprender sin código primero 
+●​ Aquí descubrirás por qué separar la lógica matemática de la sintaxis de 
+programación acelera tu aprendizaje inicial. Evitarás luchar contra errores de código 
+mientras intentas entender cómo funciona un algoritmo. Construirás una intuición 
+sólida antes de escribir tu primera línea en Python. 
+●​ Reducción de la carga cognitiva al separar concepto de sintaxis. 
+●​ Ventajas de ver la mecánica interna de forma visual antes de automatizarla con 
+código. 
+●​ Material de apoyo: Guía visual de ruta de aprendizaje (Excel 
+ Código). 
+→
+Autoevaluación del Módulo 0.1: ¿Cuál es la diferencia esencial entre escribir una regla 
+explícita (como una condición SI) y entrenar un modelo de aprendizaje automático a partir 
+de datos? 
+ 
+Módulo 0.2: Excel como Laboratorio de Datos 
+Lección 0.2.1: Anatomía mecánica en celdas 
+
+●​ Esta lección te muestra cómo traducir los componentes clave de un modelo a celdas 
+visibles en una hoja de cálculo. Aprenderás a ubicar entradas (features), salidas 
+esperadas (targets) y parámetros (pesos y sesgos) en zonas claras. Tendrás tu 
+primer mapa mental de cómo fluye la información en una tabla. 
+●​ Traducción de entradas (features), salidas (targets) y parámetros (pesos y sesgos) a 
+bloques visibles. 
+●​ Organización limpia de la hoja para auditar cálculos sin perder el hilo. 
+●​ Material de apoyo: Plantilla Excel Base (estructura limpia de bloques de entrada, 
+parámetros y salida). 
+Lección 0.2.2: Referencias relativas y absolutas 
+●​ Aquí aprenderás a fijar parámetros clave usando el símbolo $ para que tus fórmulas 
+no se rompan al arrastrarlas. Dominarás cómo proyectar un mismo cálculo a lo largo 
+de cientos o miles de filas de forma confiable. Evitarás los errores de 
+desplazamiento más comunes en hojas de cálculo. 
+●​ Uso de referencias relativas frente a absolutas ($) sobre parámetros fijos. 
+●​ Proyección segura de fórmulas a lo largo de múltiples filas. 
+●​ Material de apoyo: Diagrama de flujo del ciclo de predicción y hoja de práctica de 
+referencias. 
+Lección 0.2.3: Lectura visual con gráficos y tablas 
+●​ En esta lección aprenderás a construir e interpretar gráficos de dispersión (scatter 
+plots) para mirar los datos antes de calcular. Verás cómo una buena visualización 
+revela tendencias, agrupaciones o anomalías de un vistazo. Aprenderás a presentar 
+tablas ordenadas y fáciles de leer. 
+●​ Construcción de gráficos de dispersión (scatter plots) en Excel. 
+●​ Lectura visual de patrones y limpieza básica de presentación en tablas. 
+●​ Material de apoyo: Entregable del Nivel 0 — Plantilla base limpia + diagnóstico de 
+regla vs. modelo. 
+Autoevaluación del Módulo 0.2: Si fijas la celda de un peso o sesgo con referencia 
+absoluta ($) y arrastras la fórmula hacia abajo en 100 filas, ¿qué logras evitar y qué ocurre 
+con las celdas de entrada de cada fila si usas referencia relativa? 
+ 
+Nivel 1: Matemáticas Visuales y Preparación de Datos 
+Objetivo del nivel: Construir la base cuantitativa y estadística operando directamente sobre 
+rangos, sin cálculo diferencial formal. 
+ 
+Módulo 1.1: Álgebra y Operaciones Matriciales en Celdas 
+Lección 1.1.1: Funciones aplicadas paso a paso 
+●​ Esta lección traduce la idea de función matemática (
+) a una cadena de 
+𝑥→𝑓(𝑥) →𝑦
+celdas fácil de seguir. Verás cómo un dato de entrada entra en una operación y 
+produce una salida concreta. Perderás el miedo a la notación de funciones viéndola 
+funcionar en vivo. 
+●​ Lectura práctica de 
+ como transformación paso a paso. 
+𝑥→𝑓(𝑥) →𝑦
+●​ Descomposición de cálculos en pasos intermedios visibles en Excel. 
+●​ Material de apoyo: Hoja de ejercicios interactivos de funciones aplicadas en celdas. 
+Lección 1.1.2: Vectores y matrices en Excel 
+●​ Aquí aprenderás a ver listas de números como vectores y tablas bidimensionales 
+como matrices dentro de Excel. Practicarás operaciones clave como 
+
+SUMAPRODUCTO y MMULT para combinar pesos y datos sin repetir fórmulas 
+manuales. Entenderás cómo se multiplican y alinean estructuras numéricas. 
+●​ Vectores (filas/columnas) y matrices (tablas) como estructuras de datos numéricos. 
+●​ Uso práctico de SUMAPRODUCTO y MMULT para cálculos limpios y escalables. 
+●​ Material de apoyo: Hoja de ejercicios interactivos de producto punto y transformación 
+lineal en celdas. 
+Autoevaluación del Módulo 1.1: ¿Qué representa un vector y qué representa una matriz 
+en términos de filas y columnas dentro de una hoja de cálculo, y para qué sirve 
+SUMAPRODUCTO en este contexto? 
+ 
+Módulo 1.2: Estadística, Probabilidad y Calidad del Dato 
+Lección 1.2.1: Promedios y dispersión en datos reales 
+●​ Esta lección explica qué miden la media y la mediana, cuándo los valores extremos 
+distorsionan un promedio y cómo leer la dispersión con la desviación estándar. Verás 
+cómo se forma la curva en forma de campana a partir de datos cotidianos. 
+Entenderás la variabilidad de tus datos sin necesidad de fórmulas complejas de 
+cálculo. 
+●​ Media frente a mediana y sensibilidad ante valores extremos. 
+●​ Desviación estándar e intuición visual de la campana en Excel. 
+●​ Material de apoyo: Guía visual de medidas de tendencia central y dispersión. 
+Lección 1.2.2: Correlación vs. Causalidad 
+●​ Aquí aprenderás a calcular coeficientes de correlación en Excel y a detectar cuándo 
+dos variables se mueven juntas por coincidencia o por un tercer factor. Evitarás 
+confundir una relación estadística con una causa real. Desarrollarás criterio crítico 
+antes de sacar conclusiones de un dataset. 
+●​ Cálculo e interpretación del coeficiente de correlación en Excel. 
+●​ Identificación de relaciones espurias y diferencia entre correlación y causalidad. 
+●​ Material de apoyo: Ejemplos guiados de correlación engañosa en datos reales. 
+Lección 1.2.3: Limpieza de datos y prueba honesta (Train vs. Test) 
+●​ En esta lección aprenderás a detectar datos rotos o valores atípicos y a dividir tus 
+datos en conjuntos de Entrenamiento (Train) y Prueba (Test). Verás por qué evaluar 
+un modelo con los mismos datos con los que se ajustó puede ser engañoso. 
+Prepararás datasets limpios y confiables para modelar. 
+●​ Detección de ruido, inconsistencias y valores atípicos en hojas de cálculo. 
+●​ Partición manual en conjuntos de Entrenamiento (Train) y Prueba (Test). 
+●​ Material de apoyo: Dataset real con ruido para limpieza; Checklist de auditoría de 
+calidad de datos; Entregable del Nivel 1. 
+Autoevaluación del Módulo 1.2: ¿Por qué separamos los datos en conjuntos de 
+Entrenamiento (Train) y Prueba (Test) antes de evaluar qué tan bien funciona un modelo? 
+ 
+Nivel 2: Machine Learning Clásico y Optimización 
+Iterativa 
+Objetivo del nivel: Implementar modelos supervisados y no supervisados, comprendiendo 
+cómo se mide y minimiza el error paso a paso. 
+ 
+Módulo 2.1: Regresión y Funciones de Pérdida 
+
+Lección 2.1.1: La ecuación de la recta y sus parámetros 
+●​ Esta lección conecta la ecuación de la recta con una predicción real construida en 
+Excel. Verás cómo cambian la inclinación y la altura de la recta al modificar sus 
+parámetros. Entenderás geométricamente qué hace un modelo lineal al ajustarse a 
+puntos. 
+●​ Interpretación visual de pendiente ( ) e intercepto ( ) sobre datos reales. 
+𝑤
+𝑏
+●​ Cálculo de predicciones fila por fila a partir de parámetros ajustables. 
+●​ Material de apoyo: Plantilla interactiva de Regresión Lineal con gráfico de dispersión 
+y recta. 
+Lección 2.1.2: Cuantificación del error (MAE vs. MSE) 
+●​ Aquí aprenderás a medir qué tanto se equivoca el modelo en cada fila y cómo 
+resumir ese error en un solo número. Compararás MAE y MSE para ver por qué 
+elevar el error al cuadrado castiga con más fuerza los fallos grandes. Graficarás 
+cómo cambia el error al mover un parámetro. 
+●​ Cálculo del error por fila y comparación entre error absoluto medio (MAE) y error 
+cuadrático medio (MSE). 
+●​ Construcción de la curva de pérdida al variar un parámetro. 
+●​ Material de apoyo: Plantilla con cálculo de MAE/MSE y curva de error. 
+Lección 2.1.3: Regresión múltiple y polinómica 
+●​ Esta lección muestra cómo incorporar más variables de entrada o crear columnas 
+auxiliares (
+) para modelar curvas. Verás cómo una fórmula lineal en sus 
+𝑥
+2, 𝑥
+3
+parámetros puede ajustarse a relaciones curvas en los datos. Ampliarás tu primer 
+modelo lineal sin salir de Excel. 
+●​ Regresión con múltiples variables de entrada en columnas ordenadas. 
+●​ Creación de columnas auxiliares (
+) para capturar patrones curvos. 
+𝑥
+2, 𝑥
+3
+●​ Material de apoyo: Plantilla de Regresión Lineal y Polinómica con gráfico combinado. 
+Autoevaluación del Módulo 2.1: ¿Cuál es la diferencia práctica entre usar MAE y MSE 
+para medir el error cuando un modelo comete un fallo muy grande en una fila? 
+ 
+Módulo 2.2: Descenso del Gradiente (El Motor del Aprendizaje) 
+Lección 2.2.1: Mover el parámetro y medir el cambio 
+●​ Esta lección te muestra cómo saber en qué dirección ajustar un parámetro 
+observando si el error sube o baja. Aprenderás a leer la pendiente de la curva de 
+pérdida de forma intuitiva, sin cálculo diferencial formal. Entenderás cómo el modelo 
+"siente" hacia dónde mejorar. 
+●​ Dirección de cambio del error al ajustar un parámetro ligeramente. 
+●​ Lectura intuitiva de la pendiente de la curva de pérdida. 
+●​ Material de apoyo: Hoja de exploración de sensibilidad y cambio del error. 
+Lección 2.2.2: Tasa de aprendizaje y pasos visibles en Excel 
+●​ Aquí descubrirás qué es la tasa de aprendizaje ( ) y cómo define el tamaño de cada 
+α
+paso de ajuste. Simularás 30 iteraciones o épocas una debajo de otra en Excel, sin 
+referencias circulares, viendo cómo cae el error paso a paso. Tendrás el algoritmo de 
+optimización más importante de la IA frente a tus ojos. 
+●​ Rol de la tasa de aprendizaje ( ) en la magnitud de cada actualización. 
+α
+●​ Despliegue explícito de 30 épocas fila por fila sin referencias circulares. 
+●​ Material de apoyo: Simulador de Iteraciones en Excel (30 épocas visibles + gráfico 
+de pérdida). 
+
+Lección 2.2.3: Diagnóstico de convergencia 
+●​ Esta lección te enseña a diagnosticar qué ocurre cuando el entrenamiento va bien, 
+se queda atascado o se descontrola. Aprenderás a reconocer visualmente 
+convergencia estable, estancamiento, oscilación y divergencia por una tasa de 
+aprendizaje excesiva. Sabrás qué ajustar cuando la curva de error no baja como 
+esperas. 
+●​ Identificación de convergencia estable, estancamiento, oscilación y divergencia. 
+●​ Ajuste práctico de la tasa de aprendizaje según el comportamiento de la curva. 
+●​ Material de apoyo: Tabla de diagnóstico (Síntoma 
+ Causa 
+ Ajuste). 
+→
+→
+Autoevaluación del Módulo 2.2: ¿Qué ocurre en la curva de error y en las actualizaciones 
+del parámetro si la tasa de aprendizaje ( ) es demasiado grande? 
+α
+ 
+Módulo 2.3: Clasificación Clásica, Clustering y Diagnóstico de Ajuste 
+Lección 2.3.1: De valores continuos a probabilidades (Regresión Logística) 
+●​ Esta lección explica cómo pasar de predecir números continuos a estimar 
+probabilidades entre 0 y 1 usando la función sigmoide. Verás la forma de "S" de la 
+sigmoide en Excel y cómo fijar un umbral de decisión para clasificar resultados. 
+Entenderás el paso natural de la regresión a la clasificación. 
+●​ Aplicación de la función sigmoide para transformar valores en probabilidades entre 0 
+y 1. 
+●​ Uso de un umbral de decisión para convertir probabilidades en categorías. 
+●​ Material de apoyo: Plantilla de Regresión Logística con curva sigmoide y umbral 
+ajustable. 
+Lección 2.3.2: Agrupar y clasificar con reglas y distancias 
+●​ Aquí verás tres familias clásicas de aprendizaje en acción mediante ejemplos 
+visuales y sencillos en Excel. Compararás cercanía entre puntos (KNN), 
+encadenarás reglas tipo "sí/no" (árboles de decisión) y moverás centros de grupo 
+paso a paso (K-Means). Distinguirás entre clasificar con etiquetas y agrupar datos 
+sin etiquetas. 
+●​ Clasificación por cercanía (KNN) y decisiones encadenadas (árboles simples). 
+●​ Agrupamiento iterativo sin etiquetas (K-Means) en tablas y gráficos. 
+●​ Material de apoyo: Hojas visuales de práctica para KNN, árboles de decisión y K-
+Means. 
+Lección 2.3.3: ¿Adivina o aprende? Evaluación y Matriz de Confusión 
+●​ Esta lección te enseña a detectar si un modelo se queda corto (subajuste) o 
+memoriza los datos en exceso (sobreajuste) comparando Train y Test. Aprenderás a 
+construir y leer una Matriz de Confusión dinámica en Excel junto con métricas 
+básicas de clasificación. Evaluarás tus modelos con criterios objetivos. 
+●​ Comparación de desempeño en Train y Test para detectar subajuste y sobreajuste. 
+●​ Construcción e interpretación de una Matriz de Confusión (Accuracy, Precision, 
+Recall). 
+●​ Material de apoyo: Infografía de residuos (underfitting vs. overfitting); Plantilla de 
+Matriz de Confusión; Entregable del Nivel 2. 
+Autoevaluación del Módulo 2.3: ¿Cómo distingues en la práctica entre un modelo con 
+subajuste (underfitting) y uno con sobreajuste (overfitting) al comparar su error en Train y en 
+Test? 
+ 
+
+Nivel 3: La Neurona Artificial y Redes Multicapa 
+(Forward Pass) 
+Objetivo del nivel: Escalar de modelos simples a arquitecturas neuronales profundas 
+auditables celda por celda. 
+ 
+Módulo 3.1: Anatomía de la Neurona y Fronteras de Decisión 
+Lección 3.1.1: Estructura interna de una neurona artificial 
+●​ Esta lección desarma una neurona artificial para mostrar cómo combina entradas, 
+pesos, sesgo y función de activación. Verás paso a paso cómo se calcula la suma 
+ponderada ( ) y cómo se genera la activación de salida. Comprenderás la pieza 
+𝑧
+fundamental de las redes neuronales. 
+●​ Cálculo de la suma ponderada más el sesgo ( ) en celdas visibles. 
+𝑧
+●​ Paso de  por una función de activación para obtener la salida de la neurona. 
+𝑧
+●​ Material de apoyo: Esquema anatómico de la neurona artificial. 
+Lección 3.1.2: Funciones de activación en comparación 
+●​ Aquí compararás de forma visual y numérica las funciones Sigmoide, Tangente 
+Hiperbólica (
+) y ReLU en Excel. Observarás qué ocurre cuando los valores 
+tanh
+crecen o se vuelven negativos, incluyendo saturación y pendiente nula. Elegirás la 
+función adecuada sabiendo cómo se comporta en cada rango. 
+●​ Comparación visual y operativa entre Sigmoide, 
+ y ReLU. 
+tanh
+●​ Efectos de saturación en los extremos y zonas de pendiente nula (como en ReLU). 
+●​ Material de apoyo: Hoja comparativa con gráficos de Sigmoide, 
+ y ReLU. 
+tanh
+Lección 3.1.3: Límites de una sola neurona y el problema XOR 
+●​ Esta lección demuestra por qué una sola neurona puede separar patrones simples 
+pero falla en problemas como XOR. Verás de manera visual qué significa 
+separabilidad lineal y por qué ciertos patrones exigen combinar varias unidades. 
+Entenderás el límite exacto de una neurona aislada. 
+●​ Separabilidad lineal frente a patrones no separables linealmente como XOR. 
+●​ Demostración práctica en Excel de por qué una neurona sola no resuelve XOR. 
+●​ Material de apoyo: Plantilla interactiva con dataset lineal y dataset XOR. 
+Autoevaluación del Módulo 3.1: ¿Por qué una sola neurona con activación estándar no 
+logra resolver por sí misma el problema XOR? 
+ 
+Módulo 3.2: Redes Multicapa y Propagación Hacia Adelante (Forward 
+Pass) 
+Lección 3.2.1: Arquitectura por capas en Excel 
+●​ Esta lección te enseña a organizar una red neuronal multicapa en bloques 
+ordenados (Entrada 
+ Capa Oculta 
+ Salida) dentro de Excel. Usarás convenciones 
+→
+→
+de color y estructura para que las conexiones sean fáciles de auditar. Evitarás el 
+caos de fórmulas cruzadas al escalar el tamaño de la red. 
+●​ Diseño ordenado en bloques de capas de entrada, ocultas y de salida. 
+●​ Convenciones visuales y de color para auditar referencias entre capas. 
+●​ Material de apoyo: Plantilla «Red Multicapa Forward» (2 entradas 
+ 3 ocultas 
+ 1 
+→
+→
+salida). 
+Lección 3.2.2: El poder de la no linealidad 
+
+●​ Aquí verás cómo combinar varias neuronas ocultas con activaciones no lineales 
+permite construir fronteras de decisión complejas. Descubrirás por qué, si quitas la 
+no linealidad, apilar capas colapsa el comportamiento a una simple transformación 
+lineal. Comprenderás por qué las funciones de activación hacen posible el 
+aprendizaje profundo. 
+●​ Cómo múltiples neuronas ocultas combinan regiones para formar fronteras 
+complejas. 
+●​ Por qué sin activación no lineal varias capas equivalen a una sola transformación 
+lineal. 
+●​ Material de apoyo: Simulación comparativa con y sin activación no lineal. 
+Lección 3.2.3: Conteo de parámetros y dimensionamiento 
+●​ Esta lección te enseña a contar cuántos pesos y sesgos tiene una red según el 
+número de neuronas por capa. Analizarás qué sucede cuando una red tiene 
+demasiados parámetros para pocos datos. Aprenderás a dimensionar arquitecturas 
+con criterio. 
+●​ Cálculo total de pesos y sesgos entre capas consecutivas. 
+●​ Riesgos de sobreparametrización cuando el tamaño del dataset es reducido. 
+●​ Material de apoyo: Calculadora de parámetros y checklist de validación dimensional; 
+Entregable del Nivel 3. 
+Autoevaluación del Módulo 3.2: Si tienes una capa de entrada con 2 características y una 
+capa oculta con 3 neuronas (cada una con su propio sesgo), ¿cuántos pesos y cuántos 
+sesgos hay entre la entrada y esa capa oculta? 
+ 
+Nivel 4: Retropropagación (Backpropagation) y 
+Frontera de Excel 
+Objetivo del nivel: Completar el ciclo cerrado de aprendizaje profundo en una hoja de 
+cálculo y reconocer el punto exacto donde nace la necesidad de programar. 
+ 
+Módulo 4.1: Intuición de Backpropagation y Ciclo Completo 
+Lección 4.1.1: Repartir el error hacia atrás 
+●​ Esta lección explica cómo rastrear el error desde la predicción final hacia las capas 
+anteriores para saber qué aportó cada peso. Verás cómo se distribuye la 
+"responsabilidad" del error a través de las conexiones. Entenderás el sentido inverso 
+del cálculo respecto al forward pass. 
+●​ Flujo inverso del error desde la salida hacia las capas previas. 
+●​ Atribución de cuánto influyó cada conexión en el error final. 
+●​ Material de apoyo: Diagrama de flujo bidireccional (Forward vs. Backward). 
+Lección 4.1.2: Encadenar cambios paso a paso 
+●​ Aquí aprenderás cómo se encadenan los cambios de un peso temprano hasta el 
+error final usando celdas intermedias claras. Verás cómo multiplicar sensibilidades 
+paso a paso permite ajustar pesos ocultos sin necesidad de cálculo simbólico 
+complejo. Entenderás la lógica práctica de la regla de la cadena. 
+●​ Encadenamiento de sensibilidades paso a paso a través de celdas intermedias. 
+●​ Conexión práctica entre la variación de un peso oculto y el cambio en la pérdida. 
+●​ Material de apoyo: Hoja guiada de cálculo encadenado de sensibilidades. 
+Lección 4.1.3: Entrenamiento completo en Excel 
+
+●​ Esta lección integra Forward, cálculo de pérdida, Backward y actualización de 
+parámetros en un ciclo completo auditable. Verás cómo el modelo predice, mide su 
+error, calcula señales hacia atrás y actualiza sus valores en Excel. Completarás el 
+núcleo mecánico de una red neuronal sin usar código. 
+●​ Integración de Forward 
+ Pérdida 
+ Backward 
+ Actualización en bloques claros. 
+→
+→
+→
+●​ Auditoría celda por celda de un ciclo completo de entrenamiento. 
+●​ Material de apoyo: Libro de trabajo «Entrenamiento Completo» con auditoría de 
+sensibilidad. 
+Autoevaluación del Módulo 4.1: ¿Cuál es el propósito del paso hacia atrás (backward) 
+después de calcular la pérdida en una red neuronal? 
+ 
+Módulo 4.2: Límites de Excel y Puente Conceptual al Código 
+Lección 4.2.1: Solver y simulación de Monte Carlo en Excel 
+●​ Esta lección muestra cómo aprovechar herramientas avanzadas de Excel como 
+Solver y simulaciones de Monte Carlo para cerrar el bloque. Verás qué se puede 
+resolver con optimización o muestreo aleatorio dentro de una hoja de cálculo. 
+Conocerás el techo práctico de lo que puedes explorar sin programar. 
+●​ Uso básico de Solver para optimización y Monte Carlo para simulaciones repetidas. 
+●​ Alcances y limitaciones prácticas de estas herramientas en hojas de cálculo. 
+●​ Material de apoyo: Plantilla de cierre con ejemplo de optimización y simulación. 
+Lección 4.2.2: Frontera tecnológica: cuándo Excel deja de ser viable 
+●​ Aquí identificarás con claridad el punto en que Excel deja de ser la herramienta 
+adecuada para entrenar o escalar modelos. Analizarás el impacto del volumen de 
+datos, las redes con millones de parámetros y el uso de GPU. Reconocerás el salto 
+a código como una necesidad técnica natural, no como un capricho. 
+●​ Límites de filas, memoria y velocidad en hojas de cálculo frente a datasets grandes. 
+●​ Por qué redes grandes y entrenamientos masivos requieren Python y hardware 
+acelerado (como GPU). 
+●​ Material de apoyo: Guía visual de la frontera tecnológica de Excel. 
+Lección 4.2.3: Mapa de equivalencia hacia el código 
+●​ Esta lección traduce todo lo que hiciste en Excel a su equivalente conceptual en 
+Python y librerías de aprendizaje automático. Verás cómo rangos, tablas y fórmulas 
+se corresponden con arrays, tensores y pasos de entrenamiento. Llegarás al Bloque 
+II sabiendo exactamente qué va a hacer el código. 
+●​ Correspondencia directa entre celdas/rangos de Excel y tensores/capas en código. 
+●​ Preparación mental y técnica para iniciar el trabajo en Python. 
+●​ Material de apoyo: Tabla de equivalencia (Excel 
+ Python/PyTorch); Checklist de 
+↔
+transición; Entregable del Nivel 4. 
+Autoevaluación del Módulo 4.2: Menciona dos señales claras de que un problema ya 
+superó la frontera práctica de Excel y justifica el paso a Python. 
+ 
+BLOQUE II: TRANSICIÓN A CÓDIGO, IA 
+GENERATIVA Y PRODUCCIÓN 
+
+Nivel 5: Transición a Python y Ecosistema de 
+Desarrollo 
+Objetivo del nivel: Trasladar los modelos ya comprendidos en Excel a un entorno profesional 
+en la nube sin fricción de instalación. 
+ 
+Módulo 5.1: Python y Google Colab para Analistas de Excel 
+Lección 5.1.1: Primeros pasos en Google Colab 
+●​ Esta lección te introduce a Google Colab para ejecutar código en el navegador sin 
+configurar entornos locales complejos. Aprenderás a trabajar con celdas de texto y 
+código, crear variables básicas y leer mensajes de error sin frustrarte. Darás tus 
+primeros pasos en Python apoyado en la lógica que ya dominas. 
+●​ Uso de Google Colab, variables básicas y ejecución de celdas paso a paso. 
+●​ Lectura e interpretación inicial de errores comunes en Python. 
+●​ Material de apoyo: Cuaderno base de inicio rápido en Google Colab. 
+Lección 5.1.2: Tablas y cálculos en Python (Pandas y NumPy) 
+●​ Aquí traducirás tus tablas y rangos de Excel a DataFrames de Pandas y arreglos 
+numéricos de NumPy. Verás cómo realizar operaciones vectorizadas rápidas sobre 
+columnas y matrices sin arrastrar fórmulas hacia abajo. Conectarás tu experiencia 
+en hojas de cálculo con las herramientas estándar de datos. 
+●​ Equivalencia entre tablas de Excel, DataFrames de Pandas y arrays de NumPy. 
+●​ Operaciones vectorizadas y selección de filas/columnas en código. 
+●​ Material de apoyo: Tabla de traducción Excel 
+ Pandas/NumPy y cuaderno de 
+↔
+práctica. 
+Lección 5.1.3: Visualización profesional con Matplotlib 
+●​ Esta lección te enseña a generar gráficos de dispersión, líneas de ajuste y curvas de 
+pérdida usando Matplotlib. Replicarás en código las visualizaciones que antes 
+armabas con el menú de gráficos de Excel. Aprenderás a inspeccionar datos y 
+resultados gráficamente desde tu cuaderno. 
+●​ Creación de gráficos de dispersión, líneas y curvas de pérdida en Matplotlib. 
+●​ Lectura visual de modelos y entrenamiento directamente desde Python. 
+●​ Material de apoyo: Cuaderno con plantillas gráficas reproducibles. 
+Autoevaluación del Módulo 5.1: ¿Qué representan en Python un DataFrame de Pandas y 
+un array de NumPy en comparación con las estructuras que usabas en Excel? 
+ 
+Módulo 5.2: Librerías de Machine Learning y Deep Learning 
+Lección 5.2.1: Modelos clásicos en Scikit-Learn 
+●​ Esta lección muestra cómo implementar regresión, clasificación y partición Train/Test 
+usando Scikit-Learn. Verás cómo modelos que armaste paso a paso en Excel se 
+entrenan y evalúan en pocas líneas de código. Entenderás qué automatiza la librería 
+por debajo gracias a tu base previa. 
+●​ División Train/Test y entrenamiento de modelos clásicos con Scikit-Learn. 
+●​ Comparación entre el proceso manual en Excel y la llamada a funciones ya listas. 
+●​ Material de apoyo: Cuaderno guiado replicando un modelo del Bloque I en Scikit-
+Learn. 
+Lección 5.2.2: Tensores y cálculo automático en PyTorch y TensorFlow 
+
+●​ Aquí descubrirás qué es un tensor y cómo el cálculo automático de gradientes 
+reemplaza el cálculo manual hacia atrás que hiciste en Excel. Verás cómo el ciclo de 
+predicción, pérdida y actualización se expresa de forma estructurada en frameworks 
+de deep learning. Conectará tu comprensión del Nivel 4 con el código moderno. 
+●​ Anatomía de un tensor y cálculo automático de gradientes (autograd). 
+●​ Reemplazo del backward manual por flujos automatizados en PyTorch o TensorFlow. 
+●​ Material de apoyo: Cuaderno comparativo del ciclo de entrenamiento en código. 
+Lección 5.2.3: Conexión con APIs y automatización de datos 
+●​ Esta lección te enseña a conectar tus cuadernos o flujos con servicios externos 
+mediante APIs. Verás cómo enviar datos, recibir respuestas estructuradas y 
+automatizar pasos repetitivos de obtención o procesamiento. Empezarás a conectar 
+modelos con aplicaciones reales. 
+●​ Consumo básico de APIs y manejo de respuestas en Python. 
+●​ Automatización sencilla de flujos de datos desde un cuaderno. 
+●​ Material de apoyo: Cuaderno de ejemplo de consumo de API; Entregable del Nivel 5. 
+Autoevaluación del Módulo 5.2: ¿Qué tarea del Nivel 4 automatiza el cálculo automático 
+de gradientes en librerías de deep learning y por qué es clave haberla entendido antes en 
+Excel? 
+ 
+Nivel 6: Arquitecturas Profundas Especializadas y 
+Transformers 
+Objetivo del nivel: Comprender cómo las redes neuronales se adaptan a imágenes, 
+secuencias y lenguaje natural. 
+ 
+Módulo 6.1: Visión Artificial y Datos Secuenciales 
+Lección 6.1.1: Redes Convolucionales (CNN) y filtros sobre imágenes 
+●​ Esta lección explica cómo funcionan las redes convolucionales deslizando filtros o 
+kernels sobre matrices de píxeles. Verás cómo distintos filtros resaltan bordes, 
+texturas o patrones locales dentro de una imagen. Conectarás las matrices del Nivel 
+1 con el reconocimiento visual. 
+●​ Filtros o kernels deslizándose sobre matrices numéricas que representan píxeles. 
+●​ Detección progresiva de patrones locales a características más complejas. 
+●​ Material de apoyo: Animación visual de convolución y cuaderno exploratorio de 
+filtros. 
+Lección 6.1.2: Redes Recurrentes (RNN) y memoria secuencial 
+●​ Aquí entenderás cómo las redes recurrentes procesan secuencias paso a paso 
+manteniendo un estado de memoria. Verás cómo este enfoque se aplica a series de 
+tiempo o texto donde el orden importa. Identificarás también sus límites al recordar 
+secuencias largas. 
+●​ Procesamiento secuencial elemento a elemento con estado oculto de memoria. 
+●​ Aplicaciones en secuencias y dificultades al retener información lejana. 
+●​ Material de apoyo: Esquema secuencial de recurrencia y ejemplo aplicado. 
+Autoevaluación del Módulo 6.1: ¿Qué hace un filtro o kernel al desplazarse sobre una 
+matriz de píxeles en una red convolucional? 
+ 
+Módulo 6.2: Mecanismo de Atención y Transformers 
+
+Lección 6.2.1: Cómo el modelo "pone atención" a las palabras clave 
+●​ Esta lección presenta la intuición del mecanismo de atención para entender cómo un 
+modelo relaciona palabras a distancia. Usarás la analogía de buscar, coincidir y 
+extraer información para comprender cómo se ponderan las relaciones en una 
+secuencia. Entenderás el núcleo que superó muchas limitaciones de las secuencias 
+rígidas. 
+●​ Intuición de cómo el modelo pondera relevancia entre tokens de una secuencia. 
+●​ Analogía práctica de búsqueda, coincidencia y extracción de información. 
+●​ Material de apoyo: Infografía del mecanismo de atención y cuaderno visual pequeño. 
+Lección 6.2.2: Anatomía de un Transformer 
+●​ Aquí verás cómo se ensamblan los bloques de atención y capas de procesamiento 
+para formar la arquitectura Transformer. Comprenderás cómo esta estructura 
+permite procesar secuencias con mayor paralelismo y escalar a modelos grandes. 
+Tendrás el mapa arquitectónico detrás de los sistemas modernos de lenguaje. 
+●​ Estructura general de bloques de un Transformer y flujo de información. 
+●​ Por qué esta arquitectura permitió escalar el entrenamiento y el procesamiento de 
+texto. 
+●​ Material de apoyo: Diagrama de arquitectura Transformer y guía de lectura; 
+Entregable del Nivel 6. 
+Autoevaluación del Módulo 6.2: ¿Qué problema resuelve el mecanismo de atención frente 
+al procesamiento estrictamente secuencial paso a paso en secuencias largas? 
+ 
+Nivel 7: Inteligencia Artificial Generativa e Ingeniería de 
+Prompts 
+Objetivo del nivel: Dominar el funcionamiento interno, control y evaluación de los Modelos 
+de Lenguaje (LLM) y sistemas multimodales. 
+ 
+Módulo 7.1: Mecánica de los Modelos Generativos 
+Lección 7.1.1: Tokenización y predicción del siguiente token 
+●​ Esta lección explica cómo un modelo de lenguaje divide el texto en piezas llamadas 
+tokens y predice cuál viene a continuación. Verás que generar una respuesta es un 
+proceso probabilístico paso a paso, no consultar una base de respuestas fijas. 
+Entenderás cómo se construye el texto palabra o subpalabra a subpalabra. 
+●​ División de texto en tokens y asignación de probabilidades al siguiente token. 
+●​ Generación iterativa paso a paso a partir del contexto acumulado. 
+●​ Material de apoyo: Explorador visual de tokenización y predicción probabilística. 
+Lección 7.1.2: Embeddings y espacio vectorial del significado 
+●​ Aquí conectarás los vectores del Nivel 1 con la representación del significado en 
+múltiples dimensiones. Verás cómo conceptos o frases con significados cercanos 
+tienden a ubicarse cerca en un espacio vectorial. Comprenderás cómo las máquinas 
+representan relaciones semánticas con números. 
+●​ Representación de tokens o textos como vectores numéricos en múltiples 
+dimensiones. 
+●​ Intuición de cercanía semántica dentro de un espacio vectorial. 
+●​ Material de apoyo: Visualización conceptual de embeddings y similitud. 
+Lección 7.1.3: Ventana de contexto, temperatura y muestreo 
+
+●​ Esta lección te muestra cómo controlar el comportamiento de un modelo mediante 
+parámetros como temperatura, muestreo y ventana de contexto. Verás qué cambia 
+cuando buscas respuestas más precisas o más variadas y qué ocurre cuando se 
+supera el contexto disponible. Aprenderás a ajustar la generación según la tarea. 
+●​ Efecto de la temperatura y las reglas de muestreo en la elección del siguiente token. 
+●​ Límites de la ventana de contexto y su impacto en lo que el modelo "tiene presente". 
+●​ Material de apoyo: Tabla de ajuste de parámetros de generación según caso de uso. 
+Autoevaluación del Módulo 7.1: ¿Qué ocurre en la selección del siguiente token cuando 
+aumentas o reduces el parámetro de temperatura en un modelo generativo? 
+ 
+Módulo 7.2: Prompt Engineering y Multimodalidad 
+Lección 7.2.1: Patrones avanzados de prompting y salidas estructuradas 
+●​ Esta lección te enseña a diseñar instrucciones claras usando ejemplos (few-shot), 
+razonamiento paso a paso y formatos estructurados como JSON. Verás cómo pasar 
+de pedir algo al azar a obtener respuestas consistentes y fáciles de procesar por 
+software. Mejorarás la fiabilidad de tus interacciones con el modelo. 
+●​ Uso de zero-shot, few-shot, razonamiento guiado y esquemas de salida 
+estructurada. 
+●​ Reducción de ambigüedad para integrar salidas de texto con otras herramientas. 
+●​ Material de apoyo: Guía de patrones de prompting y plantillas de salida estructurada. 
+Lección 7.2.2: Multimodalidad: texto, imagen, audio y video 
+●​ Aquí explorarás cómo los sistemas modernos combinan y generan información a 
+través de distintas modalidades como texto, imagen, audio y video. Verás qué 
+implica alinear representaciones de distintos tipos de datos en un mismo sistema. 
+Conocerás los usos prácticos más habituales de la multimodalidad. 
+●​ Procesamiento conjunto y generación entre texto, imagen, audio y video. 
+●​ Casos de aplicación prácticos y consideraciones al trabajar con distintas 
+modalidades. 
+●​ Material de apoyo: Cuadro de capacidades y ejemplos multimodales. 
+Lección 7.2.3: Alucinaciones, sesgos y evaluación de salidas 
+●​ Esta lección aborda cómo detectar alucinaciones, sesgos y fallos en las respuestas 
+generativas mediante criterios y pruebas sistemáticas. Aprenderás a no confiar 
+ciegamente en una respuesta bien redactada y a auditar su calidad. Desarrollarás 
+hábitos de evaluación rigurosa antes de confiar en un resultado. 
+●​ Identificación de alucinaciones, sesgos y errores plausibles pero incorrectos. 
+●​ Métodos prácticos para evaluar y auditar respuestas generativas. 
+●​ Material de apoyo: Rúbrica de evaluación de respuestas generativas; Entregable del 
+Nivel 7. 
+Autoevaluación del Módulo 7.2: ¿Por qué una respuesta de un modelo generativo puede 
+sonar coherente y bien escrita pero contener información falsa (alucinación)? 
+ 
+Nivel 8: Sistemas Avanzados, Agentes y Producción 
+(Nivel Experto) 
+Objetivo del nivel: Diseñar, desplegar y gobernar soluciones completas de IA en entornos 
+reales. 
+ 
+
+Módulo 8.1: Conocimiento Externo y Adaptación de Modelos 
+Lección 8.1.1: RAG (Recuperación Aumentada con Información Externa) 
+●​ Esta lección explica cómo conectar un modelo de lenguaje con documentos o datos 
+propios mediante recuperación de información relevante. Verás por qué consultar 
+fuentes actualizadas o específicas reduce errores sobre información privada o 
+reciente. Entenderás el flujo básico de buscar contexto y generar con base en él. 
+●​ Arquitectura básica de recuperación de información externa antes de generar la 
+respuesta. 
+●​ Ventajas de fundamentar respuestas en documentos propios o actualizados. 
+●​ Material de apoyo: Diagrama de flujo de un sistema RAG. 
+Lección 8.1.2: Buscar por significado y bases vectoriales 
+●​ Aquí aprenderás cómo se almacenan y consultan grandes cantidades de vectores 
+para encontrar textos parecidos en significado. Verás cómo funciona la búsqueda 
+por similitud (como la similitud del coseno) a escala. Entenderás el motor de 
+búsqueda semántica detrás de muchos sistemas modernos. 
+●​ Indexación de vectores y búsqueda por similitud semántica a escala. 
+●​ Diferencia entre buscar por coincidencia exacta de palabras y buscar por significado. 
+●​ Material de apoyo: Ejemplo práctico de similitud vectorial y bases de datos 
+vectoriales. 
+Lección 8.1.3: Fine-Tuning frente a RAG y prompting 
+●​ Esta lección te ayuda a decidir cuándo basta mejorar el prompt, cuándo usar RAG o 
+cuándo entrenar/ajustar pesos (fine-tuning). Compararás costos, complejidad, 
+mantenimiento y tipo de problema a resolver. Evitarás sobreingeniería eligiendo la 
+estrategia más adecuada para cada caso. 
+●​ Criterios para elegir entre prompting, RAG y fine-tuning. 
+●​ Comparación de esfuerzo de mantenimiento, datos necesarios y control de 
+comportamiento. 
+●​ Material de apoyo: Matriz de decisión (Prompting vs. RAG vs. Fine-Tuning). 
+Autoevaluación del Módulo 8.1: ¿En qué situación conviene más usar RAG sobre tus 
+propios documentos en lugar de hacer fine-tuning de entrada? 
+ 
+Módulo 8.2: Agentes Inteligentes y Orquestación 
+Lección 8.2.1: Agentes autónomos, herramientas y memoria 
+●​ Esta lección explica cómo un modelo puede actuar como agente cuando se le dan 
+herramientas, memoria y un ciclo de decisión. Verás cómo el sistema puede 
+consultar funciones, revisar resultados intermedios y avanzar hacia un objetivo. 
+Entenderás la diferencia entre una consulta aislada y un flujo con acciones. 
+●​ Uso de herramientas (function calling), memoria y ciclos iterativos de acción. 
+●​ Diseño de pasos seguros y acotados para evitar bucles o acciones no deseadas. 
+●​ Material de apoyo: Esquema del ciclo de un agente con herramientas y memoria. 
+Lección 8.2.2: Sistemas multiagente y coordinación de roles 
+●​ Aquí verás cómo dividir tareas complejas entre varios agentes o roles especializados 
+que colaboran y se revisan entre sí. Aprenderás cuándo conviene separar 
+responsabilidades (por ejemplo, investigar, redactar y verificar). Identificarás los 
+retos de coordinación y control en estos sistemas. 
+●​ Reparto de tareas entre roles especializados y flujos de coordinación. 
+●​ Beneficios y riesgos de complejidad al orquestar múltiples agentes. 
+
+●​ Material de apoyo: Patrones de colaboración multiagente y checklist de control. 
+Autoevaluación del Módulo 8.2: ¿Qué añade el uso de herramientas y memoria a un 
+modelo de lenguaje cuando pasa de responder un mensaje a operar como agente? 
+ 
+Módulo 8.3: MLOps, Gobernanza y Proyecto Final Integrador 
+Lección 8.3.1: Operar un sistema en el mundo real 
+●​ Esta lección muestra qué se necesita para mantener un sistema funcionando en 
+producción sin que se degrade en silencio. Aprenderás a vigilar latencia, costos de 
+uso y cambios en los datos reales (drift) con el paso del tiempo. Entenderás que 
+desplegar es solo el comienzo del ciclo de vida del sistema. 
+●​ Monitoreo de latencia, costos de inferencia y pérdida de precisión por cambio de 
+datos (drift). 
+●​ Versionado y seguimiento básico para mantener sistemas estables en el tiempo. 
+●​ Material de apoyo: Checklist operativo de mantenimiento y monitoreo. 
+Lección 8.3.2: Ética, seguridad, privacidad y gobernanza 
+●​ Aquí revisarás las responsabilidades clave al trabajar con datos sensibles, riesgos 
+de seguridad y posibles impactos en las personas. Aprenderás a proteger 
+información confidencial, limitar accesos y documentar decisiones del sistema. 
+Construirás soluciones más seguras y responsables. 
+●​ Privacidad de datos, control de riesgos y prevención de usos indebidos. 
+●​ Transparencia, trazabilidad y criterios responsables al desplegar soluciones. 
+●​ Material de apoyo: Guía de gobernanza, privacidad y revisión de riesgos. 
+Lección 8.3.3: Proyecto Final Integrador 
+●​ Esta lección guía el cierre del curso mediante un proyecto completo de principio a 
+fin. Partirás de explorar y validar la lógica en Excel, pasarás a implementarlo en 
+código y lo conectarás con una solución aplicada o flujo funcional. Consolidarás todo 
+lo aprendido en un entregable real que demuestra tu dominio. 
+●​ Construcción de un proyecto end-to-end integrando análisis inicial, modelado y 
+aplicación práctica. 
+●​ Documentación clara de decisiones, resultados y aprendizajes obtenidos. 
+●​ Material de apoyo: Rúbrica y guía del Proyecto Final Integrador; Entregable del Nivel 
+8. 
+Autoevaluación del Módulo 8.3: ¿Por qué es necesario monitorear un modelo después de 
+ponerlo en producción incluso si funcionó bien durante las pruebas iniciales? 
+ 
+ 
+Aquí tienes el resumen de la arquitectura y el plan de implementación para publicar tu curso 
+gratuito con registro solo por nombre: 
+ 
+●​ Tecnología elegida: React es la opción más conveniente de la lista para este curso 
+de texto, guías y ejercicios, por su ecosistema amplio, facilidad para desarrollarlo 
+con asistencia de IA y comodidad al organizar vistas y progreso del alumno frente a 
+alternativas más pesadas (Angular, Ember), antiguas/limitadas (jQuery, Backbone), 
+más pequeñas en ecosistema (Svelte, Preact, Vue) o enfocadas solo en estilos UI 
+(Semantic UI, Foundation). 
+●​ Límites reales (nada "ilimitado" sin matices): Ni el hosting gratuito ni los servicios 
+gratuitos de datos/autenticación son infinitos; tienen topes de ancho de banda, 
+
+almacenamiento, base de datos o solicitudes mensuales, y si el curso crece pueden 
+pausarse, pedir actualización a un plan de pago o requerir ajustes de consumo. 
+●​ Registro solo con nombre y guardado de progreso: El hosting estático solo sirve 
+archivos y no crea cuentas ni guarda progreso por sí solo; como el registro es solo 
+ingresar el nombre, puedes guardar el perfil y el avance localmente en el navegador 
+(localStorage) para arranque inmediato sin cuentas de correo, o sincronizarlo con un 
+servicio gratuito de base de datos/backend ([VERIFICAR: qué comprobar] límites 
+de plan gratuito, políticas de uso y requisitos de seguridad/CORS) si quieres 
+persistencia entre dispositivos. 
+●​ Plan paso a paso con IA y costo cero: Define las pantallas (inicio/registro por 
+nombre, temario, lección con guía/ejercicios y panel de avance), arma la base en 
+React con asistencia de IA, conecta el guardado local o servicio gratuito elegido, 
+pruébalo y despliégalo en un hosting estático gratuito. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página Principal del Curso: IA sin Caja 
+Negra: De Cero a Redes Neuronales en 
+Excel (y Puente a Python) 
+Hero (Encabezado Principal) 
+Titular principal: 
+Entiende cómo funciona la Inteligencia Artificial por dentro —desde regresiones hasta redes 
+neuronales— usando Excel y sin programar 
+ 
+Subtítulo: 
+Un curso gratuito, visual y paso a paso para dominar la lógica matemática y mecánica de la 
+IA antes de enfrentarte al código. Entra solo con tu nombre y aprende viendo cada celda 
+moverse. 
+ 
+Llamado a la acción (CTA): 
+[ Empezar gratis ahora — Solo ingresa tu nombre ] 
+ 
+100% gratis · Sin tarjeta de crédito · Sin instalar programas complejos 
+ 
+4 Beneficios Concretos 
+1.​ Adiós a la "caja negra" y al bloqueo por el código: Separa la lógica de los 
+algoritmos de la sintaxis de programación. Entiendes primero qué hace cada modelo 
+y por qué funciona antes de pasar a Python. 
+
+2.​ Matemáticas visibles celda por celda: Cambia pesos, sesgos y tasas de 
+aprendizaje en Excel y observa en tiempo real cómo se ajusta una curva o cómo 
+baja el error, sin que te aplasten las fórmulas abstractas. 
+3.​ Un puente real hacia la IA moderna: No te quedas en lo básico ni en el aire: 
+recorres desde la intuición de datos y regresión hasta la retropropagación en Excel y 
+luego das el salto a Python, Colab, LLMs, RAG y agentes. 
+4.​ Aprendizaje práctico con guías, simulaciones y autoevaluaciones: Cada módulo 
+combina explicaciones claras, materiales de apoyo, hojas interactivas y preguntas de 
+autoevaluación para comprobar que de verdad entendiste. 
+Resumen del Temario 
+El curso está organizado en dos grandes bloques para que avances sin saltos bruscos: 
+ 
+Bloque I: El Núcleo Mecánico en Excel (Sin Código) 
+●​ Nivel 0 — Preparación, Lógica y Excel como Laboratorio: Reglas fijas vs. 
+modelos que aprenden, estructura de celdas, referencias absolutas y lectura visual 
+de datos. 
+●​ Nivel 1 — Matemáticas Visuales y Preparación de Datos: Funciones, vectores y 
+matrices en Excel, promedios y dispersión, correlación vs. causalidad, limpieza de 
+datos y separación Train/Test. 
+●​ Nivel 2 — Machine Learning Clásico y Optimización Iterativa: Regresión lineal y 
+polinómica, funciones de pérdida (MAE y MSE), descenso del gradiente paso a paso 
+(30 épocas visibles), clasificación, clustering y diagnóstico de ajuste. 
+●​ Nivel 3 — La Neurona Artificial y Redes Multicapa (Forward Pass): Anatomía de 
+una neurona, funciones de activación, el problema XOR, redes por capas, no 
+linealidad y conteo de parámetros. 
+●​ Nivel 4 — Retropropagación (Backpropagation) y Frontera de Excel: Reparto 
+del error hacia atrás, regla de la cadena intuitiva, entrenamiento completo en Excel y 
+mapa de equivalencia hacia el código. 
+Bloque II: Transición a Código, IA Generativa y Producción 
+●​ Nivel 5 — Transición a Python y Ecosistema de Desarrollo: Google Colab, 
+NumPy, Pandas, Matplotlib, Scikit-Learn, cálculo automático de gradientes y 
+consumo básico de APIs. 
+●​ Nivel 6 — Arquitecturas Profundas Especializadas y Transformers: Redes 
+convolucionales (CNN), redes recurrentes (RNN), mecanismo de atención y 
+arquitectura Transformer. 
+●​ Nivel 7 — Inteligencia Artificial Generativa e Ingeniería de Prompts: 
+Tokenización, embeddings, temperatura y ventana de contexto, patrones de 
+prompting, multimodalidad y evaluación de alucinaciones. 
+●​ Nivel 8 — Sistemas Avanzados, Agentes y Producción: RAG, bases de datos 
+vectoriales y fine-tuning; agentes autónomos y sistemas multiagente; MLOps, ética/
+gobernanza y proyecto final integrador. 
+Para Quién Es y Para Quién NO Es 
+Para quién SÍ es este curso 
+●​ Estudiantes y autodidactas de 18 a 32 años (de carreras técnicas o no técnicas) 
+que quieren entender cómo aprende una IA sin chocar de entrada con un muro de 
+código y cálculo avanzado. 
+
+●​ Personas que ya saben usar Excel a nivel básico y quieren ver cómo una hoja de 
+cálculo puede convertirse en un laboratorio visual para entender modelos predictivos 
+y redes neuronales. 
+●​ Quienes intentaron aprender IA antes y se frustraron porque los cursos saltaban 
+directo a librerías en Python o a demostraciones matemáticas densas sin explicar la 
+mecánica interna. 
+●​ Quienes buscan una ruta completa, desde los fundamentos visuales en Excel 
+hasta conceptos de Python, LLMs, RAG y agentes. 
+Para quién NO es este curso 
+●​ Quienes ya dominan cálculo diferencial, álgebra lineal y programación en 
+Python/PyTorch y buscan una especialización profunda o investigación académica 
+avanzada. 
+●​ Quienes solo quieren un atajo de 20 minutos para copiar prompts rápidos sin 
+entender cómo funcionan los modelos por debajo. 
+●​ Quienes esperan un entorno de código desde el minuto uno y no quieren invertir 
+tiempo construyendo y auditando modelos en hojas de cálculo primero. 
+Preguntas Frecuentes (FAQ) 
+1. ¿De verdad es gratis? ¿Me van a cobrar después o pedir tarjeta? 
+ 
+El acceso al curso es gratuito y no necesitas ingresar tarjeta de crédito para registrarte. Solo 
+escribes tu nombre para empezar. 
+ 
+2. ¿Necesito saber programar o tener un nivel alto de matemáticas? 
+ 
+No. El Bloque I está diseñado justamente para personas sin experiencia previa en 
+programación ni base matemática avanzada. Solo necesitas saber abrir Excel y hacer 
+operaciones básicas. 
+ 
+3. ¿Por qué aprender IA en Excel si en el mundo real se usa Python? 
+ 
+Porque aprender un lenguaje de programación y la lógica matemática de un algoritmo al 
+mismo tiempo suele generar saturación. En Excel ves cada paso en celdas y gráficos; 
+cuando llegas a Python, el código ya tiene sentido porque sabes qué está ocurriendo por 
+debajo. 
+ 
+4. ¿Cómo funciona el registro si solo me pide mi nombre? 
+ 
+El registro está pensado para que entres sin fricción: pones tu nombre y accedes al 
+contenido. (Nota de diseño: recuerda aclarar aquí cómo se guarda el avance —por ejemplo, 
+en el mismo navegador del dispositivo— para que el alumno no espere sincronización 
+automática entre distintos equipos si usas guardado local). 
+ 
+5. ¿Cuánto tiempo me toma completar el curso? 
+ 
+Depende de tu ritmo y de qué tan a fondo hagas cada hoja y ejercicio. Puedes avanzar 
+módulo a módulo a tu propio paso, dedicándole ratos cortos en la semana y revisando las 
+simulaciones y autoevaluaciones sin presiones. 
+
+ 
+ 
+ 
+Encuesta Rápida de Prueba — IA sin Caja Negra 
+1. ¿Qué lección o tema del curso te resultó más útil hasta ahora y por qué? 
+(Respuesta abierta breve) 
+2. ¿En qué parte del curso sentiste más fricción o te atascaste (por ejemplo: fórmulas 
+de Excel, conceptos matemáticos, salto a Python o falta de algún paso intermedio)? 
+(Respuesta abierta breve) 
+3. ¿Qué tan claro te pareció el avance paso a paso desde las celdas en Excel hasta 
+los conceptos más avanzados? 
+●​ [ ] Muy claro, entendí la conexión en cada paso 
+●​ [ ] Bastante claro, aunque hubo partes que tuve que releer 
+●​ [ ] Algo confuso en ciertos momentos 
+●​ [ ] Difícil de seguir sin más apoyo 
+4. ¿Qué recurso te ayudó más a entender los temas (hojas/simulaciones en Excel, 
+explicaciones paso a paso, gráficos/esquemas o autoevaluaciones)? 
+(Respuesta abierta breve o selección múltiple) 
+5. Si existiera una versión ampliada o más completa de este curso (por ejemplo: con 
+más ejercicios guiados, plantillas extra, proyectos resueltos o acompañamiento/
+resolución de dudas), ¿cuál es el rango de precio que considerarías justo pagar? 
+●​ [ ] $0 (solo me interesa contenido gratuito) 
+●​ [ ] Menos de $15 USD (o equivalente en tu moneda local) 
+●​ [ ] Entre $15 y $30 USD 
+●​ [ ] Entre $31 y $60 USD 
+●​ [ ] Más de $60 USD 
+6. Si pudieras mejorar una sola cosa de lo que probaste hoy para hacer el curso 
+mucho mejor, ¿qué cambiarías? 
+(Respuesta abierta breve) 
+Consejo rápido para aplicarla 
+Envíala justo cuando el alumno termine un bloque importante o el curso de prueba, y deja 
+claro que su respuesta ayuda a mejorar el material gratuito y definir qué extras valen la 
+pena en el futuro. 
+ 
+
+ 
+Persona 1: Camila (Estudiante universitaria, área administrativa) 
+1.​ ¿Qué lección o tema del curso te resultó más útil hasta ahora y por qué? Ver el 
+descenso del gradiente con las 30 épocas desplegadas en Excel. Por primera vez 
+entendí qué hace realmente el modelo paso a paso en vez de solo escuchar 
+palabras raras. 
+2.​ ¿En qué parte del curso sentiste más fricción o te atascaste (por ejemplo: fórmulas 
+de Excel, conceptos matemáticos, salto a Python o falta de algún paso intermedio)? 
+Cuando pasamos a encadenar los cambios hacia atrás en la parte de 
+retropropagación. Tuve que mirar las celdas varias veces para seguir qué dependía 
+de qué. 
+3.​ ¿Qué tan claro te pareció el avance paso a paso desde las celdas en Excel hasta los 
+conceptos más avanzados? 
+●​ [x] Bastante claro, aunque hubo partes que tuve que releer 
+4.​ ¿Qué recurso te ayudó más a entender los temas (hojas/simulaciones en Excel, 
+explicaciones paso a paso, gráficos/esquemas o autoevaluaciones)? Hojas/
+simulaciones en Excel y gráficos/esquemas. 
+5.​ Si existiera una versión ampliada o más completa de este curso (por ejemplo: con 
+más ejercicios guiados, plantillas extra, proyectos resueltos o acompañamiento/
+resolución de dudas), ¿cuál es el rango de precio que considerarías justo pagar? 
+●​ [x] Entre $15 y $30 USD 
+6.​ Si pudieras mejorar una sola cosa de lo que probaste hoy para hacer el curso mucho 
+mejor, ¿qué cambiarías? Agregaría un mini repaso visual justo antes de empezar 
+con el cálculo hacia atrás para no perder el hilo. 
+Persona 2: Andrés (Autodidacta, trabaja en logística y ventas) 
+1.​ ¿Qué lección o tema del curso te resultó más útil hasta ahora y por qué? La 
+diferencia entre reglas fijas (como un SI) y un modelo que ajusta parámetros con 
+datos, además de la regresión lineal en Excel. Me sirvió mucho para conectar el 
+curso con cosas que veo en el trabajo. 
+2.​ ¿En qué parte del curso sentiste más fricción o te atascaste (por ejemplo: fórmulas 
+de Excel, conceptos matemáticos, salto a Python o falta de algún paso intermedio)? 
+Al empezar con Python y Google Colab. Aunque ya entendía la lógica de Excel, me 
+costó un poco acostumbrarme a escribir código y leer los primeros errores. 
+3.​ ¿Qué tan claro te pareció el avance paso a paso desde las celdas en Excel hasta los 
+conceptos más avanzados? 
+●​ [x] Bastante claro, aunque hubo partes que tuve que releer 
+4.​ ¿Qué recurso te ayudó más a entender los temas (hojas/simulaciones en Excel, 
+explicaciones paso a paso, gráficos/esquemas o autoevaluaciones)? Explicaciones 
+paso a paso y hojas/simulaciones en Excel. 
+5.​ Si existiera una versión ampliada o más completa de este curso (por ejemplo: con 
+más ejercicios guiados, plantillas extra, proyectos resueltos o acompañamiento/
+resolución de dudas), ¿cuál es el rango de precio que considerarías justo pagar? 
+●​ [x] Menos de $15 USD (o equivalente en tu moneda local) 
+6.​ Si pudieras mejorar una sola cosa de lo que probaste hoy para hacer el curso mucho 
+mejor, ¿qué cambiarías? Pondría más ejemplos cortos de código en Python 
+comparados lado a lado con la celda equivalente de Excel. 
+
+Persona 3: Valentina (Diseñadora / creadora de contenido, curiosidad 
+por la IA) 
+1.​ ¿Qué lección o tema del curso te resultó más útil hasta ahora y por qué? La parte de 
+redes neuronales, funciones de activación y cómo funcionan los modelos 
+generativos y los prompts. Me ayudó a dejar de ver la IA como magia y entender qué 
+pasa por detrás. 
+2.​ ¿En qué parte del curso sentiste más fricción o te atascaste (por ejemplo: fórmulas 
+de Excel, conceptos matemáticos, salto a Python o falta de algún paso intermedio)? 
+En las operaciones matriciales y en algunos términos más técnicos de arquitectura 
+de modelos, donde sentí que iba un poco rápido para mi perfil. 
+3.​ ¿Qué tan claro te pareció el avance paso a paso desde las celdas en Excel hasta los 
+conceptos más avanzados? 
+●​ [x] Algo confuso en ciertos momentos 
+4.​ ¿Qué recurso te ayudó más a entender los temas (hojas/simulaciones en Excel, 
+explicaciones paso a paso, gráficos/esquemas o autoevaluaciones)? Gráficos/
+esquemas y explicaciones paso a paso. 
+5.​ Si existiera una versión ampliada o más completa de este curso (por ejemplo: con 
+más ejercicios guiados, plantillas extra, proyectos resueltos o acompañamiento/
+resolución de dudas), ¿cuál es el rango de precio que considerarías justo pagar? 
+●​ [x] $0 (solo me interesa contenido gratuito) 
+6.​ Si pudieras mejorar una sola cosa de lo que probaste hoy para hacer el curso mucho 
+mejor, ¿qué cambiarías? Que los diagramas y analogías visuales acompañen aún 
+más los temas de matrices y modelos avanzados. 
+Persona 4: Mateo (Estudiante de ingeniería en primeros semestres) 
+1.​ ¿Qué lección o tema del curso te resultó más útil hasta ahora y por qué? Entender 
+cómo se mide el error (MSE vs. MAE), cómo funciona el descenso del gradiente y 
+cómo se conecta todo eso con las librerías en Python. Ordenó muy bien cosas que 
+había escuchado sueltas. 
+2.​ ¿En qué parte del curso sentiste más fricción o te atascaste (por ejemplo: fórmulas 
+de Excel, conceptos matemáticos, salto a Python o falta de algún paso intermedio)? 
+No me atasqué en lo conceptual, pero en las hojas más largas de Excel tuve que 
+tener cuidado con las referencias y los bloques para no equivocarme al revisar. 
+3.​ ¿Qué tan claro te pareció el avance paso a paso desde las celdas en Excel hasta los 
+conceptos más avanzados? 
+●​ [x] Muy claro, entendí la conexión en cada paso 
+4.​ ¿Qué recurso te ayudó más a entender los temas (hojas/simulaciones en Excel, 
+explicaciones paso a paso, gráficos/esquemas o autoevaluaciones)? Hojas/
+simulaciones en Excel y autoevaluaciones. 
+5.​ Si existiera una versión ampliada o más completa de este curso (por ejemplo: con 
+más ejercicios guiados, plantillas extra, proyectos resueltos o acompañamiento/
+resolución de dudas), ¿cuál es el rango de precio que considerarías justo pagar? 
+●​ [x] Entre $31 y $60 USD 
+6.​ Si pudieras mejorar una sola cosa de lo que probaste hoy para hacer el curso mucho 
+mejor, ¿qué cambiarías? Incluiría un proyecto resuelto paso a paso con datos más 
+sucios o reales para practicar el cierre completo de principio a fin. 
+ 
+
+ 
+Lo que muestran los comentarios de prueba es muy revelador: el núcleo visual del curso 
+funciona y genera momentos de claridad real (como ver las 30 épocas de descenso del 
+gradiente o entender la diferencia entre reglas fijas y modelos), pero aparecen fricciones 
+claras en retropropagación, operaciones matriciales para perfiles no técnicos, el 
+primer salto a Python/Colab y la auditoría de hojas largas. A la vez, la disposición a 
+pagar varía según el perfil (desde $0 hasta el rango de 
+60 USD). 
+15–
+ 
+Para proteger la promesa de accesibilidad y no "romper" el gancho gratuito, la monetización 
+debe apoyarse en profundidad aplicada, ahorro de fricción y acompañamiento, nunca 
+en esconder los conceptos base detrás de un muro de pago. 
+ 
+Opción 1: Freemium Escalable (Base Gratuita Completa + "Kit de 
+Aceleración y Casos Resueltos") 
+Esta opción mantiene intacto el curso gratuito como puerta de entrada y motor de confianza, 
+y monetiza ofreciendo herramientas listas para usar, comparativas lado a lado y 
+proyectos resueltos que responden directamente a los puntos de fricción detectados. 
+ 
+●​ Versión gratuita de entrada: 
+○​ Acceso completo a los módulos principales del Bloque I (Excel) y Bloque II 
+(introducción a Python, IA generativa y fundamentos), con las explicaciones 
+esenciales, gráficos base, simuladores centrales y autoevaluaciones. 
+○​ Refuerzo gratuito de claridad basado en el feedback: añadir un mini repaso 
+visual antes de la retropropagación y diagramas más claros en matrices y 
+arquitecturas. 
+●​ Oferta de pago (rango sugerido: $15 – $29 USD, pago único): 
+○​ Paquete de plantillas auditadas y solucionarios: versiones limpias y 
+comentadas de las hojas de Excel (incluyendo el ciclo completo de 
+backpropagation y forward pass con código de colores para auditar 
+referencias sin perderse). 
+○​ Guía comparativa "Excel vs. Python lado a lado": cuadernos de Google 
+Colab con el equivalente exacto de cada fórmula y bloque de Excel, más 
+glosario de errores comunes de principiante. 
+○​ Proyectos resueltos con datos reales/sucios: 2 o 3 casos prácticos 
+completos de principio a fin (limpieza de datos imperfectos, modelado, 
+evaluación y salto a código) con su paso a paso documentado. 
+●​ Por qué funciona con este público: Respeta a quienes buscan aprender gratis 
+(como perfiles creativos o exploradores iniciales) y entrega valor tangible a 
+estudiantes administrativos, autodidactas o de ingeniería que quieren ahorrar 
+tiempo, evitar errores de auditoría y ver proyectos completos resueltos. 
+Opción 2: Ruta Gratuita de Fundamentos + "Laboratorio Práctico y 
+Mentoría / Revisión" 
+Esta opción separa aprender la mecánica general (gratis) de aplicar el método a un 
+proyecto propio o recibir retroalimentación directa cuando el alumno se atasca o quiere 
+llevarlo a un portafolio o caso laboral. 
+ 
+
+●​ Versión gratuita de entrada: 
+○​ Todo el recorrido conceptual y visual en Excel y transición a Python/IA 
+moderna en formato auto-guiado, con materiales básicos y ejercicios 
+introductorios. 
+○​ Ideal para atraer volumen, generar boca a boca y demostrar calidad sin 
+barreras económicas. 
+●​ Oferta de pago (rango sugerido: $29 – $59 USD, según nivel de 
+acompañamiento): 
+○​ Revisión de entregables y resolución de bloqueos: espacio de preguntas/
+respuestas o revisión de sus hojas de Excel y cuadernos de Colab cuando se 
+atoren en retropropagación, fórmulas o sintaxis de Python. 
+○​ Reto / Proyecto Integrador guiado con rúbrica: acompañamiento para 
+armar un proyecto end-to-end (desde datos crudos hasta modelo/flujo 
+funcional) con retroalimentación sobre errores de diseño, overfitting o 
+estructura. 
+○​ Banco extendido de ejercicios y variantes: baterías extra de práctica por 
+nivel para quienes quieren afianzar antes de avanzar. 
+●​ Por qué funciona con este público: Los alumnos que valoran más la profundidad y 
+el cierre aplicado (como estudiantes de ingeniería o quienes buscan aplicar IA en su 
+trabajo/portafolio) suelen estar dispuestos a pagar más cuando hay validación de su 
+trabajo y casos aplicados exigentes, mientras el contenido base sigue siendo abierto 
+para todos. 
+Clave para no perder el atractivo del curso gratuito 
+●​ No recortes el "ajá!" principal: Si quitas las simulaciones clave o la lógica central 
+de la versión gratuita, el curso pierde su identidad diferenciadora. Que lo gratuito ya 
+sea bueno de verdad es lo que hace creíble la oferta de pago. 
+●​ Vende ahorro de tiempo y claridad, no "secretos": El alumno de pago no compra 
+información oculta; compra no perder horas depurando una hoja larga, tener la 
+comparativa Excel-Python a la mano o contar con un proyecto resuelto y 
+retroalimentación. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Aquí tienes la arquitectura UI/UX completa en React con estética cyberpunk tipo Nike: alto 
+contraste, tipografía condensada/geométrica con carácter atlético y técnico, bordes afilados 
+o cortes angulados, acentos neón de alta legibilidad sobre superficies oscuras, guardado 
+inmediato en localStorage, registro de nombre en Google Sheets vía endpoint externo (sin 
+bloquear la entrada del alumno si la red falla) y materiales descargables/previsualizables. 
+ 
+Nota técnica importante sobre archivos y descargas en web: un navegador no puede 
+"pre-descargar" archivos pesados directamente en el disco del usuario de forma automática 
+sin su acción por seguridad, y un archivo .xlsx no suele renderizarse como vista previa 
+nativa dentro de una etiqueta <iframe> estándar sin un visor o enlace de descarga. Lo más 
+limpio y confiable en React es ofrecer descarga directa (download / enlace limpio) y, 
+cuando aplique (como PDFs o esquemas visuales), vista previa modal/embebida 
+opcional activada por botón. 
+ 
+1. Estructura Completa de la Landing Page 
+Diseñada como un flagship drop técnico: rápida, directa, de alto impacto visual y con scroll 
+rítmico sin desbordamientos horizontales. 
+ 
+1.​ Barra de Navegación Superior (Sticky Top Bar): 
+○​ Marca del curso con estilo sport-tech + indicador de estado (FREE 
+ACCESS // EXCEL TO AI). 
+○​ Enlaces internos compactos (BENEFICIOS, TEMARIO, PERFIL, FAQ) y 
+botón principal EMPEZAR GRATIS. 
+2.​ Hero Principal (Above the Fold): 
+○​ Eyebrow técnico (ej. ZERO CODE · VISUAL LAB · LEVELS 00–08). 
+○​ Titular principal en mayúsculas contundentes: entiende cómo funciona la IA 
+por dentro —desde regresiones hasta redes neuronales— usando Excel y sin 
+programar. 
+○​ Subtítulo breve y directo + CTA primario ENTRAR CON MI NOMBRE + CTA 
+secundario VER TEMARIO. 
+○​ Bloque visual lateral/inferior tipo telemetry card mostrando el flujo DATOS EN 
+CELDAS → PESOS & ERROR → RETROPROPAGACIÓN → PYTHON. 
+3.​ Franja de 4 Beneficios Concretos: 
+○​ 4 tarjetas numeradas (01 a 04) con estética de ficha técnica deportiva: sin 
+"caja negra", matemáticas visibles celda por celda, puente real a Python/IA 
+moderna y práctica guiada con simulaciones y autoevaluaciones. 
+4.​ Arquitectura del Temario (Bloque I Excel + Bloque II Transición y Producción): 
+○​ Pestañas o acordeones limpios por Bloque I (Niveles 0–4) y Bloque II 
+(Niveles 5–8) para evitar muros interminables de texto en pantalla. 
+5.​ Sección "Para Quién SÍ Es / Para Quién NO Es": 
+○​ Dos columnas contrastadas (TARGET // FIT vs. NOT FOR // SKIP) para 
+filtrar expectativas con claridad. 
+6.​ FAQ (5 Preguntas Frecuentes): 
+○​ Acordeones accesibles con respuesta concisa sobre gratuidad, cero código, 
+Excel, registro por nombre y duración. 
+7.​ Cierre / CTA Final + Footer: 
+
+○​ Llamado final a registrarse con el nombre + pie de página con aviso de 
+privacidad básico sobre el registro del nombre y el guardado local. 
+2. Flujo de Registro y Confirmación (Solo Nombre + 
+localStorage + Google Sheets) 
+El objetivo es cero fricción: el alumno escribe su nombre, entra al instante y el registro en 
+Google Sheets ocurre en segundo plano sin frenar su experiencia. 
+ 
+Paso A: Activación del Registro 
+●​ Al pulsar EMPEZAR GRATIS o ENTRAR CON MI NOMBRE (en el Hero, navbar o 
+tarjetas), se abre un Modal (o panel focalizado) con: 
+○​ Campo de texto único: TU NOMBRE (con validación mínima: no vacío, 
+recorte de espacios, límite de caracteres). 
+○​ Checkbox opcional o texto claro de consentimiento: "Al entrar, guardo mi 
+nombre en este navegador y registro mi ingreso para estadísticas del curso." 
+○​ Botón táctil principal: DESBLOQUEAR CURSO. 
+Paso B: Ejecución en Segundo Plano (localStorage + Google Sheets) 
+1.​ Guardado inmediato en localStorage: se almacena un objeto estructurado, por 
+ejemplo:{ name, joinedAt, completedLessons: [], quizAnswers: {} }. 
+2.​ Envío asíncrono a Google Sheets: mediante un fetch no bloqueante hacia un 
+webhook/endpoint conectado a tu Google Sheet (por ejemplo, un script receptor 
+configurado con mode: 'no-cors' o respuesta JSON según tu implementación). 
+○​ Si el envío tiene éxito o tarda: el alumno no espera; pasa directo a la 
+confirmación o a la vista del curso. 
+○​ Si falla la red o el endpoint está caído: se guarda localmente igual y se 
+marca un flag pendingSync: true en localStorage para reintentar luego si se 
+desea, sin bloquear al estudiante. 
+Paso C: Pantalla / Estado de Confirmación 
+●​ Mensaje directo con estilo HUD deportivo: 
+○​ ACCESO ACTIVADO // BIENVENIDO, [NOMBRE] 
+○​ Aviso claro de funcionamiento: "Tu nombre y progreso quedan guardados en 
+este navegador y dispositivo." 
+○​ Botón primario: IR A LA LECCIÓN 0.1.1 + enlace secundario EDITAR 
+NOMBRE (por si escribió mal su nombre). 
+3. Vista de Lecciones (Workspace de Estudio) 
+Pensada para leer, consultar material descargable/embebido, practicar en Excel o avanzar a 
+Python y responder la autoevaluación del módulo sin perder el rumbo. 
+ 
+1.​ Header de Lección: 
+○​ Botón ← TEMARIO / MENÚ, breadcrumb (BLOQUE I · NIVEL 2 · 
+MÓDULO 2.2), título de la lección y botón MARCAR COMO 
+COMPLETADA (guardado al instante en localStorage). 
+2.​ Panel Lateral / Drawer de Navegación del Curso: 
+○​ Lista de Bloques, Niveles, Módulos y Lecciones con indicador visual de 
+completado y porcentaje de avance general calculado desde localStorage. 
+3.​ Cuerpo Principal de la Lección (Lectura + Recursos + Práctica): 
+
+○​ Resumen de 3 líneas destacado arriba con borde lateral neón. 
+○​ Contenido estructurado en bloques cortos con subtítulos, viñetas y 
+fórmulas/notación legibles. 
+○​ Zona de Materiales de Apoyo (Comportamiento de Botones): 
+■​ Archivos Excel (.xlsx / plantillas) y datasets: botón DESCARGAR 
+EXCEL (<a href="..." download>), más botón CÓMO USAR ESTA 
+HOJA que despliega una nota rápida de pasos en pantalla. 
+■​ PDFs, infografías o diagramas: botón VER VISTA PREVIA (abre 
+un visor/modal o panel embebido dentro de la página) + botón 
+DESCARGAR PDF/IMAGEN. 
+■​ Enlaces externos (ej. Google Colab, herramientas): botón ABRIR 
+EN NUEVA PESTAÑA (target="_blank" rel="noopener noreferrer"). 
+○​ Autoevaluación al Final del Módulo: 
+■​ Visible en la última lección de cada módulo (o accesible al pie del 
+módulo): muestra la pregunta de autoevaluación, un campo para 
+escribir o marcar su respuesta de reflexión/autocomprobación 
+(guardada en localStorage) y un botón REVELAR PUNTOS CLAVE 
+para que el alumno compare su respuesta. 
+4.​ Barra Inferior de Navegación de Lección: 
+○​ Botones ← LECCIÓN ANTERIOR y SIGUIENTE LECCIÓN → de buen 
+tamaño táctil. 
+4. Adaptación Responsive por Breakpoint (Móvil, Tablet 
+y Escritorio) 
+Regla base transversal para cero scroll horizontal (overflow-x: hidden en html/body + 
+min-width: 0 en hijos de grid/flex): 
+ 
+●​ Usar box-sizing: border-box en todo el proyecto. 
+●​ Evitar anchos fijos grandes en píxeles (width: 900px); usar max-width: 100% y 
+clamp() para tipografías fluidas. 
+●​ En tablas o bloques de código/fórmulas largas, encapsular el scroll solo dentro de 
+un contenedor interno (overflow-x: auto) y nunca en la página entera. 
+Elemento 
+UI / UX 
+Móvil (< 768px) 
+Tablet (768px – 
+1023px) 
+Escritorio (≥ 1024px) 
+
+Menú de 
+Navegación 
+Barra compacta 
+(56px–64px 
+alto) con logo, 
+botón de 
+acceso rápido y 
+botón 
+hamburguesa 
+que despliega 
+menú vertical a 
+pantalla 
+completa o 
+drawer. 
+Barra horizontal 
+compacta con 
+enlaces 
+esenciales 
+(BENEFICIOS, 
+TEMARIO, 
+FAQ) y CTA 
+EMPEZAR 
+GRATIS. 
+Barra sticky completa con 
+todos los enlaces de sección, 
+indicador de usuario 
+([NOMBRE]) si ya entró y 
+CTA principal. 
+Grillas 
+(Beneficios, 
+Temario, 
+Perfil) 
+1 columna (1fr), 
+gap de 16px. 
+En "Para quién 
+es / NO es", 
+bloques 
+apilados uno 
+sobre otro. 
+2 columnas 
+(repeat(2, 1fr)), 
+gap de 20px. 
+En temario, 
+tarjetas amplias 
+fáciles de tocar. 
+4 columnas en beneficios 
+(repeat(4, 1fr)), 2 columnas 
+en "Para quién es / NO es" y 
+vista split (menú lateral + 
+contenido) en lecciones. 
+Tamaños de 
+Texto 
+Titular Hero: 
+clamp(2rem, 
+8vw, 2.75rem) 
+(32px–44px). 
+Subtítulo: 1rem 
+(16px). Cuerpo 
+de lección: 
+1rem–
+1.0625rem 
+(16px–17px), 
+line-height: 
+1.65. 
+Titular Hero: 
+clamp(2.5rem, 
+5vw, 3.5rem). 
+Cuerpo de 
+lección: 
+1.0625rem 
+(17px), line-
+height: 1.7. 
+Titular Hero: clamp(3rem, 
+4.5vw, 4.5rem) (48px–72px) 
+en caja condensada. Cuerpo 
+de lección: 1.0625rem–
+1.125rem (17px–18px), 
+columna de lectura centrada 
+(max-width: 72ch) para fatiga 
+visual mínima. 
+
+Botones 
+Táctiles 
+Altura mínima 
+48px (min-
+height: 48px), 
+ancho completo 
+(width: 100%) 
+en CTAs 
+principales y 
+modales, 
+separación 
+mínima de 12px 
+entre botones. 
+Altura mínima 
+44px–48px, 
+ancho 
+automático o 
+agrupados en 
+fila con buen 
+espaciado (gap: 
+12px). 
+Altura 44px–48px con hover 
+nítido (cambio de borde/fondo/
+desplazamiento sutil) y 
+estados de foco visibles 
+(:focus-visible). 
+Vista de 
+Lección y 
+Materiales 
+Menú del 
+temario oculto 
+en drawer 
+deslizable; 
+botones de 
+DESCARGAR 
+y VER VISTA 
+PREVIA 
+apilados o en 
+fila adaptable; 
+vista previa 
+embebida en 
+contenedor con 
+alto controlado 
+(320px–400px). 
+Menú del 
+temario 
+colapsable; 
+botones en fila 
+limpia; vista 
+previa 
+embebida de 
+450px de alto. 
+Sidebar fija o colapsable a la 
+izquierda (280px–320px) + 
+área principal a la derecha; 
+vista previa embebida de 
+520px–640px de alto. 
+Puntos a Verificar Antes de Construir 
+●​ [VERIFICAR: qué comprobar] Límites, cuotas y política de uso del endpoint de 
+Google Sheets (por ejemplo, cuotas diarias/por minuto de ejecución de Google 
+Apps Script o del servicio de webhook que uses para escribir en la hoja de cálculo, y 
+comportamiento de respuestas/CORS desde el navegador). 
+●​ [VERIFICAR: qué comprobar] Límites de plan gratuito del hosting estático 
+elegido (ancho de banda mensual, tamaño máximo por archivo estático si subes 
+hojas Excel o PDFs directamente al repo, y reglas de despliegue). 
+●​ [VERIFICAR: qué comprobar] Comportamiento de download y vista previa de 
+archivos en distintos navegadores/móviles (cómo responde el navegador móvil al 
+descargar .xlsx o abrir PDFs/imágenes embebidas dentro del dominio). 
+ 
+
+None‎
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Como desarrollador frontend senior en React, he estructurado un sistema de diseño 
+mobile-first con estética oscura de alto contraste, cortes afilados/deportivos y acentos neón 
+legibles, cuidando cero scroll horizontal (overflow-x: hidden, min-width: 0), áreas táctiles 
+cómodas (min-height: 44px–48px) y escalado fluido con clamp(). 
+ 
+1. Sistema de Diseño (tokens.css y global.css) 
+Define variables CSS para colores, tipografía, radios/cortes, espaciado y sombras/bordes 
+sin repetir valores mágicos. 
+ 
+CSS 
+ 
+/* tokens.css */ 
+:root { 
+  /* Colores base y superficie */ 
+  --bg-canvas: #09090b; 
+  --bg-surface: #111115; 
+  --bg-surface-elevated: #18181f; 
+  --bg-input: #0e0e12; 
+ 
+  /* Texto */ 
+  --text-primary: #fafafa; 
+  --text-secondary: #a1a1aa; 
+  --text-muted: #71717a; 
+  --text-on-accent: #09090b; 
+ 
+  /* Acentos cyberpunk-deportivo */ 
+  --accent-primary: #ccff00; /* Volt / Lima neón */ 
+  --accent-primary-hover: #b8e600; 
+  --accent-secondary: #00e5ff; /* Cian técnico */ 
+  --border-subtle: rgba(255, 255, 255, 0.12); 
+  --border-strong: rgba(255, 255, 255, 0.24); 
+  --border-focus: var(--accent-primary); 
+ 
+  /* Tipografía fluida */ 
+
+None‎
+  --font-display: "Arial Narrow", "Impact", system-ui, -apple-
+system, sans-serif; 
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe 
+UI", Roboto, sans-serif; 
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, 
+Consolas, monospace; 
+ 
+  --text-xs: 0.75rem;      /* 12px */ 
+  --text-sm: 0.875rem;     /* 14px */ 
+  --text-base: 1rem;       /* 16px */ 
+  --text-lg: 1.125rem;     /* 18px */ 
+  --text-xl: 1.25rem;      /* 20px */ 
+  --text-2xl: clamp(1.5rem, 3vw, 2rem); 
+  --text-hero: clamp(2.125rem, 7vw, 4.25rem); 
+ 
+  /* Espaciado y layout */ 
+  --space-1: 0.25rem; 
+  --space-2: 0.5rem; 
+  --space-3: 0.75rem; 
+  --space-4: 1rem; 
+  --space-6: 1.5rem; 
+  --space-8: 2rem; 
+  --space-12: 3rem; 
+  --container-max: 1200px; 
+  --gutter: clamp(1rem, 4vw, 2rem); 
+ 
+  /* Geometría y targets táctiles */ 
+  --radius-sm: 2px; 
+  --radius-md: 6px; 
+  --tap-min: 48px; 
+  --z-sticky: 30; 
+  --z-drawer: 50; 
+} 
+ 
+CSS 
+ 
+/* global.css */ 
+*, 
+*::before, 
+
+*::after { 
+  box-sizing: border-box; 
+} 
+ 
+html, 
+body { 
+  margin: 0; 
+  padding: 0; 
+  width: 100%; 
+  max-width: 100vw; 
+  overflow-x: hidden; 
+  background-color: var(--bg-canvas); 
+  color: var(--text-primary); 
+  font-family: var(--font-sans); 
+  font-size: var(--text-base); 
+  line-height: 1.6; 
+  -webkit-font-smoothing: antialiased; 
+} 
+ 
+img, 
+svg, 
+video { 
+  display: block; 
+  max-width: 100%; 
+} 
+ 
+:focus-visible { 
+  outline: 2px solid var(--border-focus); 
+  outline-offset: 2px; 
+} 
+ 
+.container { 
+  width: 100%; 
+  max-width: var(--container-max); 
+  margin-inline: auto; 
+  padding-inline: var(--gutter); 
+  min-width: 0; 
+} 
+ 
+.sr-only { 
+  position: absolute; 
+
+None‎
+  width: 1px; 
+  height: 1px; 
+  padding: 0; 
+  margin: -1px; 
+  overflow: hidden; 
+  clip: rect(0, 0, 0, 0); 
+  white-space: nowrap; 
+  border: 0; 
+} 
+ 
+2. Componentes Base Responsive (Mobile-First) 
+A. Botón Base (Button.jsx / Button.css) 
+Garantiza altura táctil mínima de 48px, width: 100% en móvil cuando se solicita 
+(fullWidthMobile) y feedback claro de teclado/puntero. 
+ 
+JavaScript 
+ 
+// Button.jsx 
+import React from "react"; 
+import "./Button.css"; 
+ 
+export function Button({ 
+  children, 
+  variant = "primary", // "primary" | "secondary" | "ghost" 
+  type = "button", 
+  fullWidthMobile = true, 
+  onClick, 
+  disabled = false, 
+  ariaLabel, 
+}) { 
+  return ( 
+    <button 
+      type={type} 
+      disabled={disabled} 
+      onClick={onClick} 
+      aria-label={ariaLabel} 
+      className={[ 
+        "ui-btn", 
+        `ui-btn--${variant}`, 
+
+None‎
+        fullWidthMobile ? "ui-btn--full-mobile" : "", 
+      ] 
+        .filter(Boolean) 
+        .join(" ")} 
+    > 
+      {children} 
+    </button> 
+  ); 
+} 
+ 
+CSS 
+ 
+/* Button.css */ 
+.ui-btn { 
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center; 
+  gap: var(--space-2); 
+  min-height: var(--tap-min); 
+  padding: 0.75rem 1.25rem; 
+  border: 1px solid transparent; 
+  border-radius: var(--radius-sm); 
+  font-family: var(--font-display); 
+  font-size: var(--text-sm); 
+  font-weight: 700; 
+  letter-spacing: 0.08em; 
+  text-transform: uppercase; 
+  text-decoration: none; 
+  cursor: pointer; 
+  white-space: nowrap; 
+  max-width: 100%; 
+  transition: background-color 150ms ease, color 150ms ease, border-
+color 150ms ease; 
+} 
+ 
+.ui-btn--full-mobile { 
+  width: 100%; 
+} 
+ 
+
+.ui-btn--primary { 
+  background-color: var(--accent-primary); 
+  color: var(--text-on-accent); 
+  border-color: var(--accent-primary); 
+} 
+ 
+.ui-btn--primary:hover:not(:disabled) { 
+  background-color: var(--accent-primary-hover); 
+} 
+ 
+.ui-btn--secondary { 
+  background-color: transparent; 
+  color: var(--text-primary); 
+  border-color: var(--border-strong); 
+} 
+ 
+.ui-btn--secondary:hover:not(:disabled) { 
+  border-color: var(--accent-secondary); 
+  color: var(--accent-secondary); 
+} 
+ 
+.ui-btn--ghost { 
+  background-color: transparent; 
+  color: var(--text-secondary); 
+  border-color: transparent; 
+} 
+ 
+.ui-btn--ghost:hover:not(:disabled) { 
+  color: var(--text-primary); 
+  background-color: var(--bg-surface-elevated); 
+} 
+ 
+.ui-btn:disabled { 
+  opacity: 0.45; 
+  cursor: not-allowed; 
+} 
+ 
+@media (min-width: 768px) { 
+  .ui-btn--full-mobile { 
+    width: auto; 
+  } 
+
+None‎
+} 
+ 
+B. Navbar Adaptable en Móvil (Navbar.jsx / Navbar.css) 
+En móvil muestra marca, estado/usuario si existe y botón hamburguesa de 48px; en tablet/
+escritorio despliega enlaces horizontales y CTA. 
+ 
+JavaScript 
+ 
+// Navbar.jsx 
+import React, { useState } from "react"; 
+import { Button } from "./Button"; 
+import "./Navbar.css"; 
+ 
+export function Navbar({ userName, onOpenRegister, navLinks = [] }) 
+{ 
+  const [menuOpen, setMenuOpen] = useState(false); 
+ 
+  const handleLinkClick = () => { 
+    setMenuOpen(false); 
+  }; 
+ 
+  return ( 
+    <header className="navbar"> 
+      <div className="container navbar__inner"> 
+        <a href="#top" className="navbar__brand"> 
+          <span className="navbar__badge">AI//LAB</span> 
+          <span className="navbar__title">EXCEL TO AI</span> 
+        </a> 
+ 
+        <nav className="navbar__desktop-nav" aria-label="Navegación 
+principal"> 
+          {navLinks.map((link) => ( 
+            <a key={link.href} href={link.href} 
+className="navbar__link"> 
+              {link.label} 
+            </a> 
+          ))} 
+        </nav> 
+ 
+
+        <div className="navbar__desktop-cta"> 
+          {userName ? ( 
+            <span className="navbar__user-pill" title="Usuario 
+activo en este navegador"> 
+              ID: {userName} 
+            </span> 
+          ) : ( 
+            <Button 
+              variant="primary" 
+              fullWidthMobile={false} 
+              onClick={onOpenRegister} 
+            > 
+              Empezar gratis 
+            </Button> 
+          )} 
+        </div> 
+ 
+        <button 
+          type="button" 
+          className="navbar__burger" 
+          aria-expanded={menuOpen} 
+          aria-controls="mobile-nav-drawer" 
+          aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"} 
+          onClick={() => setMenuOpen((prev) => !prev)} 
+        > 
+          <span aria-hidden="true">{menuOpen ? "✕" : "☰"}</span> 
+        </button> 
+      </div> 
+ 
+      {menuOpen && ( 
+        <div id="mobile-nav-drawer" className="navbar__drawer"> 
+          <div className="container navbar__drawer-inner"> 
+            {userName && ( 
+              <div className="navbar__mobile-user"> 
+                SESIÓN ACTIVA: <strong>{userName}</strong> 
+              </div> 
+            )} 
+ 
+            <nav className="navbar__mobile-links" aria-label="Menú 
+móvil"> 
+              {navLinks.map((link) => ( 
+
+None‎
+                <a 
+                  key={link.href} 
+                  href={link.href} 
+                  className="navbar__mobile-link" 
+                  onClick={handleLinkClick} 
+                > 
+                  {link.label} 
+                </a> 
+              ))} 
+            </nav> 
+ 
+            {!userName && ( 
+              <Button 
+                variant="primary" 
+                onClick={() => { 
+                  setMenuOpen(false); 
+                  onOpenRegister(); 
+                }} 
+              > 
+                Empezar gratis con mi nombre 
+              </Button> 
+            )} 
+          </div> 
+        </div> 
+      )} 
+    </header> 
+  ); 
+} 
+ 
+CSS 
+ 
+/* Navbar.css */ 
+.navbar { 
+  position: sticky; 
+  top: 0; 
+  z-index: var(--z-sticky); 
+  background-color: rgba(9, 9, 11, 0.92); 
+  backdrop-filter: blur(10px); 
+  border-bottom: 1px solid var(--border-subtle); 
+
+} 
+ 
+.navbar__inner { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: var(--space-3); 
+  min-height: 64px; 
+} 
+ 
+.navbar__brand { 
+  display: inline-flex; 
+  align-items: center; 
+  gap: var(--space-2); 
+  text-decoration: none; 
+  color: var(--text-primary); 
+  min-height: var(--tap-min); 
+  min-width: 0; 
+} 
+ 
+.navbar__badge { 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  font-weight: 700; 
+  background-color: var(--accent-primary); 
+  color: var(--text-on-accent); 
+  padding: 0.2rem 0.45rem; 
+  border-radius: var(--radius-sm); 
+} 
+ 
+.navbar__title { 
+  font-family: var(--font-display); 
+  font-size: var(--text-lg); 
+  font-weight: 700; 
+  letter-spacing: 0.06em; 
+  text-transform: uppercase; 
+  white-space: nowrap; 
+} 
+ 
+.navbar__desktop-nav, 
+.navbar__desktop-cta { 
+
+  display: none; 
+} 
+ 
+.navbar__burger { 
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center; 
+  width: var(--tap-min); 
+  height: var(--tap-min); 
+  background: transparent; 
+  border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-sm); 
+  color: var(--text-primary); 
+  font-size: var(--text-xl); 
+  cursor: pointer; 
+} 
+ 
+.navbar__drawer { 
+  position: fixed; 
+  top: 65px; 
+  left: 0; 
+  right: 0; 
+  bottom: 0; 
+  z-index: var(--z-drawer); 
+  background-color: var(--bg-canvas); 
+  border-top: 1px solid var(--border-subtle); 
+  overflow-y: auto; 
+  padding-block: var(--space-6); 
+} 
+ 
+.navbar__drawer-inner { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-6); 
+} 
+ 
+.navbar__mobile-user { 
+  font-family: var(--font-mono); 
+  font-size: var(--text-sm); 
+  color: var(--accent-secondary); 
+  padding: var(--space-3); 
+
+  border: 1px solid var(--border-subtle); 
+  background-color: var(--bg-surface); 
+} 
+ 
+.navbar__mobile-links { 
+  display: flex; 
+  flex-direction: column; 
+} 
+ 
+.navbar__mobile-link { 
+  display: flex; 
+  align-items: center; 
+  min-height: var(--tap-min); 
+  padding-block: var(--space-2); 
+  color: var(--text-primary); 
+  text-decoration: none; 
+  font-family: var(--font-display); 
+  font-size: var(--text-xl); 
+  text-transform: uppercase; 
+  letter-spacing: 0.05em; 
+  border-bottom: 1px solid var(--border-subtle); 
+} 
+ 
+.navbar__user-pill { 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  color: var(--accent-primary); 
+  border: 1px solid var(--accent-primary); 
+  padding: 0.45rem 0.75rem; 
+  border-radius: var(--radius-sm); 
+  max-width: 180px; 
+  overflow: hidden; 
+  text-overflow: ellipsis; 
+  white-space: nowrap; 
+} 
+ 
+@media (min-width: 768px) { 
+  .navbar__burger, 
+  .navbar__drawer { 
+    display: none; 
+  } 
+
+None‎
+ 
+  .navbar__desktop-nav { 
+    display: flex; 
+    align-items: center; 
+    gap: var(--space-6); 
+  } 
+ 
+  .navbar__link { 
+    color: var(--text-secondary); 
+    text-decoration: none; 
+    font-size: var(--text-sm); 
+    font-weight: 500; 
+    transition: color 150ms ease; 
+  } 
+ 
+  .navbar__link:hover { 
+    color: var(--text-primary); 
+  } 
+ 
+  .navbar__desktop-cta { 
+    display: flex; 
+    align-items: center; 
+  } 
+} 
+ 
+C. Hero (Hero.jsx / Hero.css) 
+Organiza el mensaje principal, acciones y un panel técnico de progresión en una columna 
+en móvil y dos columnas en escritorio (≥ 1024px). 
+ 
+JavaScript 
+ 
+// Hero.jsx 
+import React from "react"; 
+import { Button } from "./Button"; 
+import "./Hero.css"; 
+ 
+export function Hero({ 
+  eyebrow = "ZERO CODE · VISUAL LAB · LEVELS 00–08", 
+  headline, 
+
+  subheadline, 
+  primaryCtaLabel = "Empezar gratis", 
+  secondaryCtaLabel = "Ver temario", 
+  onPrimaryClick, 
+  secondaryHref = "#modulos", 
+  stages = [], 
+}) { 
+  return ( 
+    <section id="top" className="hero"> 
+      <div className="container hero__grid"> 
+        <div className="hero__content"> 
+          <p className="hero__eyebrow">{eyebrow}</p> 
+          <h1 className="hero__headline">{headline}</h1> 
+          <p className="hero__subheadline">{subheadline}</p> 
+ 
+          <div className="hero__actions"> 
+            <Button variant="primary" onClick={onPrimaryClick}> 
+              {primaryCtaLabel} 
+            </Button> 
+            <a href={secondaryHref} className="ui-btn ui-btn--
+secondary ui-btn--full-mobile"> 
+              {secondaryCtaLabel} 
+            </a> 
+          </div> 
+        </div> 
+ 
+        <aside className="hero__panel" aria-label="Ruta visual del 
+curso"> 
+          <div className="hero__panel-header"> 
+            <span>PIPELINE DE APRENDIZAJE</span> 
+            <span className="hero__panel-tag">FREE ACCESS</span> 
+          </div> 
+ 
+          <ol className="hero__stages"> 
+            {stages.map((stage, idx) => ( 
+              <li key={stage.title} className="hero__stage"> 
+                <span className="hero__stage-num">0{idx + 1}</span> 
+                <div className="hero__stage-body"> 
+                  <strong className="hero__stage-
+title">{stage.title}</strong> 
+
+None‎
+                  <span className="hero__stage-desc">{stage.desc}</
+span> 
+                </div> 
+              </li> 
+            ))} 
+          </ol> 
+        </aside> 
+      </div> 
+    </section> 
+  ); 
+} 
+ 
+CSS 
+ 
+/* Hero.css */ 
+.hero { 
+  padding-block: clamp(2.5rem, 6vw, 4.5rem); 
+  border-bottom: 1px solid var(--border-subtle); 
+  background: 
+    radial-gradient(circle at 85% 15%, rgba(0, 229, 255, 0.08), 
+transparent 45%), 
+    radial-gradient(circle at 15% 85%, rgba(204, 255, 0, 0.07), 
+transparent 45%), 
+    var(--bg-canvas); 
+} 
+ 
+.hero__grid { 
+  display: grid; 
+  grid-template-columns: 1fr; 
+  gap: var(--space-8); 
+  align-items: center; 
+} 
+ 
+.hero__content { 
+  min-width: 0; 
+} 
+ 
+.hero__eyebrow { 
+  margin: 0 0 var(--space-3); 
+
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  color: var(--accent-secondary); 
+  letter-spacing: 0.1em; 
+  overflow-wrap: anywhere; 
+} 
+ 
+.hero__headline { 
+  margin: 0 0 var(--space-4); 
+  font-family: var(--font-display); 
+  font-size: var(--text-hero); 
+  font-weight: 700; 
+  line-height: 1.02; 
+  letter-spacing: -0.01em; 
+  text-transform: uppercase; 
+  overflow-wrap: break-word; 
+} 
+ 
+.hero__subheadline { 
+  margin: 0 0 var(--space-6); 
+  color: var(--text-secondary); 
+  font-size: clamp(1rem, 2vw, 1.1875rem); 
+  max-width: 58ch; 
+} 
+ 
+.hero__actions { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-3); 
+} 
+ 
+.hero__panel { 
+  min-width: 0; 
+  background-color: var(--bg-surface); 
+  border: 1px solid var(--border-strong); 
+  border-radius: var(--radius-sm); 
+  padding: var(--space-4); 
+} 
+ 
+.hero__panel-header { 
+  display: flex; 
+
+  align-items: center; 
+  justify-content: space-between; 
+  gap: var(--space-2); 
+  padding-bottom: var(--space-3); 
+  margin-bottom: var(--space-4); 
+  border-bottom: 1px solid var(--border-subtle); 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  color: var(--text-secondary); 
+} 
+ 
+.hero__panel-tag { 
+  color: var(--accent-primary); 
+  font-weight: 700; 
+} 
+ 
+.hero__stages { 
+  list-style: none; 
+  margin: 0; 
+  padding: 0; 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-3); 
+} 
+ 
+.hero__stage { 
+  display: flex; 
+  align-items: flex-start; 
+  gap: var(--space-3); 
+  padding: var(--space-3); 
+  background-color: var(--bg-surface-elevated); 
+  border-left: 3px solid var(--accent-primary); 
+} 
+ 
+.hero__stage-num { 
+  font-family: var(--font-mono); 
+  font-size: var(--text-sm); 
+  font-weight: 700; 
+  color: var(--accent-primary); 
+  flex-shrink: 0; 
+} 
+
+None‎
+ 
+.hero__stage-body { 
+  display: flex; 
+  flex-direction: column; 
+  min-width: 0; 
+} 
+ 
+.hero__stage-title { 
+  font-size: var(--text-sm); 
+  color: var(--text-primary); 
+} 
+ 
+.hero__stage-desc { 
+  font-size: var(--text-xs); 
+  color: var(--text-secondary); 
+} 
+ 
+@media (min-width: 640px) { 
+  .hero__actions { 
+    flex-direction: row; 
+    flex-wrap: wrap; 
+    align-items: center; 
+  } 
+} 
+ 
+@media (min-width: 1024px) { 
+  .hero__grid { 
+    grid-template-columns: 1.25fr 0.75fr; 
+    gap: var(--space-8); 
+  } 
+} 
+ 
+D. Tarjeta de Lección (LessonCard.jsx / LessonCard.css) y Grilla de Módulos 
+(ModuleGrid.jsx / ModuleGrid.css) 
+Las tarjetas de lección funcionan como botones/enlaces táctiles de alta legibilidad, y la grilla 
+de módulos pasa de 1 columna en móvil a 2 en tablet y 3 en escritorio. 
+ 
+JavaScript 
+ 
+
+None‎
+// LessonCard.jsx 
+import React from "react"; 
+import "./LessonCard.css"; 
+ 
+export function LessonCard({ 
+  code, 
+  title, 
+  summary, 
+  formatTag = "EXCEL + GUÍA", 
+  completed = false, 
+  onSelect, 
+}) { 
+  return ( 
+    <button 
+      type="button" 
+      onClick={onSelect} 
+      className={`lesson-card ${completed ? "lesson-card--done" : 
+""}`} 
+    > 
+      <div className="lesson-card__top"> 
+        <span className="lesson-card__code">{code}</span> 
+        <span className="lesson-card__status"> 
+          {completed ? "COMPLETADA" : formatTag} 
+        </span> 
+      </div> 
+ 
+      <h4 className="lesson-card__title">{title}</h4> 
+      <p className="lesson-card__summary">{summary}</p> 
+    </button> 
+  ); 
+} 
+ 
+CSS 
+ 
+/* LessonCard.css */ 
+.lesson-card { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: flex-start; 
+
+  text-align: left; 
+  width: 100%; 
+  min-height: var(--tap-min); 
+  padding: var(--space-4); 
+  background-color: var(--bg-surface-elevated); 
+  border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-sm); 
+  color: var(--text-primary); 
+  cursor: pointer; 
+  transition: border-color 150ms ease, transform 150ms ease; 
+} 
+ 
+.lesson-card:hover { 
+  border-color: var(--accent-secondary); 
+} 
+ 
+.lesson-card--done { 
+  border-left: 3px solid var(--accent-primary); 
+} 
+ 
+.lesson-card__top { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: var(--space-2); 
+  width: 100%; 
+  margin-bottom: var(--space-2); 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+} 
+ 
+.lesson-card__code { 
+  color: var(--accent-secondary); 
+  font-weight: 700; 
+} 
+ 
+.lesson-card__status { 
+  color: var(--text-muted); 
+} 
+ 
+.lesson-card--done .lesson-card__status { 
+
+None‎
+  color: var(--accent-primary); 
+} 
+ 
+.lesson-card__title { 
+  margin: 0 0 var(--space-2); 
+  font-size: var(--text-base); 
+  font-weight: 600; 
+  line-height: 1.35; 
+  overflow-wrap: anywhere; 
+} 
+ 
+.lesson-card__summary { 
+  margin: 0; 
+  font-size: var(--text-sm); 
+  color: var(--text-secondary); 
+  line-height: 1.5; 
+} 
+ 
+JavaScript 
+ 
+// ModuleGrid.jsx 
+import React from "react"; 
+import { LessonCard } from "./LessonCard"; 
+import "./ModuleGrid.css"; 
+ 
+export function ModuleGrid({ 
+  modules = [], 
+  completedIds = [], 
+  onSelectLesson, 
+}) { 
+  return ( 
+    <section id="modulos" className="modules-section"> 
+      <div className="container"> 
+        <div className="modules-section__header"> 
+          <p className="modules-section__eyebrow">CURRICULUM 
+ARCHITECTURE</p> 
+          <h2 className="modules-section__title">Módulos y 
+Lecciones</h2> 
+        </div> 
+
+None‎
+ 
+        <div className="modules-grid"> 
+          {modules.map((mod) => ( 
+            <article key={mod.id} className="module-card"> 
+              <header className="module-card__header"> 
+                <span className="module-
+card__level">{mod.levelLabel}</span> 
+                <h3 className="module-card__title">{mod.title}</h3> 
+                <p className="module-
+card__objective">{mod.objective}</p> 
+              </header> 
+ 
+              <div className="module-card__lessons"> 
+                {mod.lessons.map((lesson) => ( 
+                  <LessonCard 
+                    key={lesson.id} 
+                    code={lesson.code} 
+                    title={lesson.title} 
+                    summary={lesson.summary} 
+                    formatTag={lesson.formatTag} 
+                    completed={completedIds.includes(lesson.id)} 
+                    onSelect={() => onSelectLesson(lesson)} 
+                  /> 
+                ))} 
+              </div> 
+            </article> 
+          ))} 
+        </div> 
+      </div> 
+    </section> 
+  ); 
+} 
+ 
+CSS 
+ 
+/* ModuleGrid.css */ 
+.modules-section { 
+  padding-block: clamp(2.5rem, 6vw, 4.5rem); 
+} 
+
+ 
+.modules-section__header { 
+  margin-bottom: var(--space-6); 
+} 
+ 
+.modules-section__eyebrow { 
+  margin: 0 0 var(--space-2); 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  color: var(--accent-primary); 
+  letter-spacing: 0.1em; 
+} 
+ 
+.modules-section__title { 
+  margin: 0; 
+  font-family: var(--font-display); 
+  font-size: var(--text-2xl); 
+  text-transform: uppercase; 
+  letter-spacing: 0.03em; 
+} 
+ 
+.modules-grid { 
+  display: grid; 
+  grid-template-columns: 1fr; 
+  gap: var(--space-6); 
+} 
+ 
+.module-card { 
+  min-width: 0; 
+  background-color: var(--bg-surface); 
+  border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-sm); 
+  padding: var(--space-4); 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-4); 
+} 
+ 
+.module-card__level { 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+
+None‎
+  color: var(--accent-secondary); 
+} 
+ 
+.module-card__title { 
+  margin: var(--space-1) 0 var(--space-2); 
+  font-size: var(--text-xl); 
+  line-height: 1.25; 
+} 
+ 
+.module-card__objective { 
+  margin: 0; 
+  font-size: var(--text-sm); 
+  color: var(--text-secondary); 
+} 
+ 
+.module-card__lessons { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-3); 
+} 
+ 
+@media (min-width: 768px) { 
+  .modules-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+  } 
+} 
+ 
+@media (min-width: 1100px) { 
+  .modules-grid { 
+    grid-template-columns: repeat(3, 1fr); 
+  } 
+} 
+ 
+E. Formulario de Registro por Nombre (RegistrationForm.jsx / RegistrationForm.css) 
+Valida el nombre, guarda en localStorage de inmediato y dispara el envío a Google Sheets 
+en segundo plano sin bloquear al alumno. 
+ 
+JavaScript 
+ 
+
+// RegistrationForm.jsx 
+import React, { useState } from "react"; 
+import { Button } from "./Button"; 
+import "./RegistrationForm.css"; 
+ 
+const STORAGE_KEY = "course_user_profile_v1"; 
+ 
+export function RegistrationForm({ 
+  sheetEndpoint = "", 
+  onSuccess, 
+}) { 
+  const [name, setName] = useState(""); 
+  const [error, setError] = useState(""); 
+  const [submitting, setSubmitting] = useState(false); 
+ 
+  const handleSubmit = async (e) => { 
+    e.preventDefault(); 
+    const cleanName = name.trim(); 
+ 
+    if (cleanName.length < 2) { 
+      setError("Escribe tu nombre (al menos 2 caracteres) para 
+entrar."); 
+      return; 
+    } 
+ 
+    setError(""); 
+    setSubmitting(true); 
+ 
+    const profile = { 
+      name: cleanName, 
+      joinedAt: new Date().toISOString(), 
+      completedLessons: [], 
+      pendingSheetSync: Boolean(sheetEndpoint), 
+    }; 
+ 
+    // 1. Guardado inmediato en localStorage (fuente principal de 
+acceso y avance) 
+    try { 
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(profile)); 
+    } catch { 
+
+      // Si localStorage no está disponible, se continúa en memoria 
+vía onSuccess 
+    } 
+ 
+    // 2. Registro en Google Sheets en segundo plano sin frenar al 
+usuario 
+    if (sheetEndpoint) { 
+      fetch(sheetEndpoint, { 
+        method: "POST", 
+        mode: "no-cors", 
+        headers: { "Content-Type": "text/plain;charset=utf-8" }, 
+        body: JSON.stringify({ 
+          name: cleanName, 
+          joinedAt: profile.joinedAt, 
+        }), 
+      }).catch(() => { 
+        // Error de red silencioso para no bloquear la entrada del 
+alumno 
+      }); 
+    } 
+ 
+    setSubmitting(false); 
+    if (onSuccess) onSuccess(profile); 
+  }; 
+ 
+  return ( 
+    <form className="reg-form" onSubmit={handleSubmit} noValidate> 
+      <div className="reg-form__field"> 
+        <label htmlFor="student-name" className="reg-form__label"> 
+          ¿Cómo te llamas? 
+        </label> 
+        <input 
+          id="student-name" 
+          name="name" 
+          type="text" 
+          autoComplete="name" 
+          placeholder="Ej. Camila, Andrés, Mateo..." 
+          value={name} 
+          onChange={(e) => setName(e.target.value)} 
+          className={`reg-form__input ${error ? "reg-form__input--
+error" : ""}`} 
+
+None‎
+          aria-invalid={Boolean(error)} 
+          aria-describedby={error ? "student-name-error" : "student-
+name-help"} 
+        /> 
+        <span id="student-name-help" className="reg-form__help"> 
+          Solo pedimos tu nombre. Tu avance queda en este navegador. 
+        </span> 
+        {error && ( 
+          <p id="student-name-error" role="alert" className="reg-
+form__error"> 
+            {error} 
+          </p> 
+        )} 
+      </div> 
+ 
+      <Button type="submit" variant="primary" disabled={submitting}> 
+        {submitting ? "Entrando..." : "Entrar gratis al curso"} 
+      </Button> 
+    </form> 
+  ); 
+} 
+ 
+CSS 
+ 
+/* RegistrationForm.css */ 
+.reg-form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-4); 
+  width: 100%; 
+  min-width: 0; 
+  background-color: var(--bg-surface); 
+  border: 1px solid var(--border-strong); 
+  border-radius: var(--radius-sm); 
+  padding: var(--space-4); 
+} 
+ 
+.reg-form__field { 
+  display: flex; 
+
+  flex-direction: column; 
+  gap: var(--space-2); 
+} 
+ 
+.reg-form__label { 
+  font-family: var(--font-display); 
+  font-size: var(--text-lg); 
+  text-transform: uppercase; 
+  letter-spacing: 0.04em; 
+  color: var(--text-primary); 
+} 
+ 
+.reg-form__input { 
+  width: 100%; 
+  min-height: var(--tap-min); 
+  padding: 0.75rem 0.9rem; 
+  font-size: 1rem; /* Evita zoom automático en iOS Safari */ 
+  color: var(--text-primary); 
+  background-color: var(--bg-input); 
+  border: 1px solid var(--border-strong); 
+  border-radius: var(--radius-sm); 
+} 
+ 
+.reg-form__input:focus { 
+  border-color: var(--accent-primary); 
+  outline: none; 
+} 
+ 
+.reg-form__input--error { 
+  border-color: #ff4d4d; 
+} 
+ 
+.reg-form__help { 
+  font-size: var(--text-xs); 
+  color: var(--text-secondary); 
+} 
+ 
+.reg-form__error { 
+  margin: 0; 
+  font-size: var(--text-sm); 
+  color: #ff6b6b; 
+
+} 
+ 
+@media (min-width: 640px) { 
+  .reg-form { 
+    padding: var(--space-6); 
+  } 
+} 
+ 
+3. Breve Explicación de Cada Componente 
+●​ tokens.css y global.css: Centralizan colores oscuros con acentos neón, escalado 
+tipográfico fluido (clamp()), targets táctiles (48px) y reglas anti-desbordamiento 
+(overflow-x: hidden y min-width: 0). 
+●​ Button: Unifica botones y enlaces con aspecto de botón, asegurando buen tamaño 
+táctil, ancho completo en pantallas pequeñas y foco visible por teclado. 
+●​ Navbar: Mantiene la barra compacta en móvil con menú desplegable a pantalla 
+completa (drawer) y muestra navegación horizontal + CTA/usuario en tablet y 
+escritorio. 
+●​ Hero: Presenta la propuesta principal, botones de acción y una tarjeta de etapas de 
+aprendizaje; se apila en una columna en móvil y se divide en dos columnas en 
+escritorio. 
+●​ ModuleGrid y LessonCard: Organizan módulos y lecciones de forma escaneable, 
+pasando de 1 a 2 y 3 columnas según el ancho disponible, con estado visual de 
+lección completada. 
+●​ RegistrationForm: Captura únicamente el nombre, guarda el perfil inicial en 
+localStorage al instante y envía el registro a Google Sheets en segundo plano sin 
+bloquear el acceso del alumno. 
+ 
+ 
+ 
+ 
+Como desarrollador full-stack ligero, te muestro el flujo completo para conectar tu formulario 
+en React con Google Sheets + Google Apps Script sin montar un servidor propio: el script 
+recibe la petición, escribe una nueva fila con los datos del inscrito y actualiza una celda de 
+contador total (además de poder calcular el total con una fórmula en la misma hoja). 
+ 
+1. Configurar la Hoja de Google Sheets y Google Apps Script 
+Paso A: Preparar la hoja 
+1.​ Crea una hoja de cálculo en Google Sheets y nómbrala, por ejemplo, Inscritos 
+Curso IA. 
+2.​ Renombra la pestaña inferior a Inscritos. 
+3.​ En la fila 1 (encabezados), escribe: 
+○​ A1: Nombre 
+○​ B1: Fecha_Registro 
+
+None‎
+○​ C1: Origen 
+4.​ (Opcional pero recomendado) En una celda aparte o en otra pestaña llamada 
+Resumen, coloca un contador o fórmula dinámica, por ejemplo en A2 de 
+Resumen:=CONTARA(Inscritos!A2:A) (o COUNTA(Inscritos!A2:A) si tu hoja está 
+en inglés). Así siempre ves el total real de filas registradas sin depender de un 
+contador en memoria. 
+Paso B: Crear el script receptor 
+1.​ En Google Sheets, ve a Extensiones → Apps Script. 
+2.​ Borra el código de ejemplo y pega este receptor: 
+JavaScript 
+ 
+const SHEET_NAME = "Inscritos"; 
+const SUMMARY_SHEET_NAME = "Resumen"; 
+ 
+function doPost(e) { 
+  try { 
+    if (!e || !e.postData || !e.postData.contents) { 
+      return jsonResponse({ ok: false, error: "Solicitud vacía" }); 
+    } 
+ 
+    const payload = JSON.parse(e.postData.contents); 
+    const name = String(payload.name || "").trim(); 
+    const source = String(payload.source || "landing-react").trim(); 
+    const joinedAt = payload.joinedAt 
+      ? new Date(payload.joinedAt) 
+      : new Date(); 
+ 
+    if (name.length < 2) { 
+      return jsonResponse({ ok: false, error: "Nombre inválido" }); 
+    } 
+ 
+    const ss = SpreadsheetApp.getActiveSpreadsheet(); 
+    const sheet = ss.getSheetByName(SHEET_NAME); 
+    if (!sheet) { 
+      return jsonResponse({ ok: false, error: "No existe la hoja 
+Inscritos" }); 
+    } 
+ 
+    // Agregar fila del nuevo inscrito 
+    sheet.appendRow([name, joinedAt, source]); 
+ 
+    // Calcular total de inscritos (excluyendo encabezado en fila 1) 
+
+    const lastRow = sheet.getLastRow(); 
+    const totalInscritos = Math.max(0, lastRow - 1); 
+ 
+    // Opcional: escribir el total en la celda B2 de la pestaña 
+"Resumen" 
+    const summarySheet = ss.getSheetByName(SUMMARY_SHEET_NAME); 
+    if (summarySheet) { 
+      summarySheet.getRange("B2").setValue(totalInscritos); 
+    } 
+ 
+    return jsonResponse({ 
+      ok: true, 
+      totalInscritos: totalInscritos, 
+    }); 
+  } catch (err) { 
+    return jsonResponse({ 
+      ok: false, 
+      error: err.message || "Error interno en Apps Script", 
+    }); 
+  } 
+} 
+ 
+function jsonResponse(data) { 
+  return 
+ContentService.createTextOutput(JSON.stringify(data)).setMimeType( 
+    ContentService.MimeType.JSON 
+  ); 
+} 
+ 
+Paso C: Desplegar como Web App 
+1.​ Haz clic en Implementar → Nueva implementación. 
+2.​ En Seleccionar tipo, elige Aplicación web. 
+3.​ Configura: 
+○​ Ejecutar como: Yo (tu cuenta de Google). 
+○​ Quién tiene acceso: Cualquier persona (necesario para que tu frontend en 
+React pueda enviar datos sin iniciar sesión de Google). 
+4.​ Haz clic en Implementar, autoriza los permisos de tu cuenta y copia la URL de la 
+aplicación web ([https://script.google.com/macros/s/.../exec](https://
+script.google.com/macros/s/.../exec)). 
+Nota sobre CORS y Apps Script: con Content-Type: "text/plain;charset=utf-8" y method: 
+"POST", el navegador envía la petición sin disparar un preflight OPTIONS problemático de 
+CORS y Apps Script devuelve 200 con JSON legible si el despliegue está bien configurado. 
+
+None‎
+None‎
+ 
+2. Qué Datos se Envían y Cómo se Guardan 
+Desde React se envía un objeto JSON serializado en el cuerpo del POST: 
+ 
+JSON 
+ 
+{ 
+  "name": "Camila", 
+  "joinedAt": "2026-12-01T21:57:00.000Z", 
+  "source": "landing-react" 
+} 
+ 
+●​ name (string): el nombre limpio ingresado por el usuario (se guarda en la columna A 
+de Inscritos). 
+●​ joinedAt (string ISO): marca de tiempo en que se registró (se convierte a fecha/hora 
+en columna B). 
+●​ source (string): identificador ligero del punto de entrada (columna C), útil si luego 
+pones el formulario en el hero y en otro bloque. 
+●​ Total de registrados: se obtiene restando la fila de encabezado (lastRow - 1) en la 
+pestaña Inscritos, o mediante =CONTARA(Inscritos!A2:A) directamente en la hoja. 
+3. Formulario en React (RegistrationSheetForm.jsx) 
+Incluye validación básica del nombre, estado de carga (loading), guardado previo en 
+localStorage para no perder la sesión local y manejo explícito de mensajes de éxito o error. 
+JavaScript 
+ 
+import React, { useState } from "react"; 
+ 
+const STORAGE_KEY = "course_user_profile_v1"; 
+ 
+export function RegistrationSheetForm({ 
+  scriptUrl, 
+  source = "landing-react", 
+  onRegistered, 
+}) { 
+  const [name, setName] = useState(""); 
+  const [status, setStatus] = useState("idle"); // "idle" | 
+"loading" | "success" | "error" 
+  const [message, setMessage] = useState(""); 
+ 
+  const validateName = (value) => { 
+
+    const trimmed = value.trim(); 
+    if (!trimmed) return "Escribe tu nombre para registrarte."; 
+    if (trimmed.length < 2) return "El nombre debe tener al menos 2 
+caracteres."; 
+    if (trimmed.length > 80) return "El nombre es demasiado largo."; 
+    return ""; 
+  }; 
+ 
+  const handleSubmit = async (e) => { 
+    e.preventDefault(); 
+    const cleanName = name.trim(); 
+    const validationError = validateName(cleanName); 
+ 
+    if (validationError) { 
+      setStatus("error"); 
+      setMessage(validationError); 
+      return; 
+    } 
+ 
+    if (!scriptUrl) { 
+      setStatus("error"); 
+      setMessage("Falta configurar la URL de Google Apps Script."); 
+      return; 
+    } 
+ 
+    setStatus("loading"); 
+    setMessage(""); 
+ 
+    const joinedAt = new Date().toISOString(); 
+    const profile = { 
+      name: cleanName, 
+      joinedAt, 
+      completedLessons: [], 
+    }; 
+ 
+    try { 
+      const response = await fetch(scriptUrl, { 
+        method: "POST", 
+        headers: { 
+          "Content-Type": "text/plain;charset=utf-8", 
+        }, 
+
+        body: JSON.stringify({ 
+          name: cleanName, 
+          joinedAt, 
+          source, 
+        }), 
+      }); 
+ 
+      if (!response.ok) { 
+        throw new Error(`Error HTTP ${response.status}`); 
+      } 
+ 
+      const data = await response.json(); 
+      if (!data.ok) { 
+        throw new Error(data.error || "No se pudo guardar en la 
+hoja."); 
+      } 
+ 
+      try { 
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(profile)); 
+      } catch { 
+        // Ignorar si el navegador bloquea localStorage 
+      } 
+ 
+      setStatus("success"); 
+      setMessage(`Listo, ${cleanName}. Tu ingreso quedó 
+registrado.`); 
+      setName(""); 
+ 
+      if (onRegistered) { 
+        onRegistered(profile, data.totalInscritos); 
+      } 
+    } catch (err) { 
+      setStatus("error"); 
+      setMessage( 
+        err.message || 
+          "No se pudo conectar con Google Sheets. Intenta de nuevo 
+en unos segundos." 
+      ); 
+    } 
+  }; 
+ 
+
+  return ( 
+    <form onSubmit={handleSubmit} noValidate> 
+      <div> 
+        <label htmlFor="register-name">Tu nombre</label> 
+        <input 
+          id="register-name" 
+          name="name" 
+          type="text" 
+          value={name} 
+          onChange={(e) => { 
+            setName(e.target.value); 
+            if (status === "error") { 
+              setStatus("idle"); 
+              setMessage(""); 
+            } 
+          }} 
+          placeholder="Ej. Camila" 
+          disabled={status === "loading"} 
+          autoComplete="name" 
+        /> 
+      </div> 
+ 
+      <button type="submit" disabled={status === "loading"}> 
+        {status === "loading" ? "Registrando..." : "Registrarme 
+gratis"} 
+      </button> 
+ 
+      {status === "error" && message && ( 
+        <p role="alert" style={{ color: "#ff6b6b" }}> 
+          {message} 
+        </p> 
+      )} 
+ 
+      {status === "success" && message && ( 
+        <p role="status" style={{ color: "#ccff00" }}> 
+          {message} 
+        </p> 
+      )} 
+    </form> 
+  ); 
+} 
+
+None‎
+ 
+4. Qué Revisar si Falla el Envío 
+1.​ Permisos de la Web App en Apps Script: verifica que al desplegar seleccionaste 
+Quién tiene acceso: Cualquier persona y Ejecutar como: Yo. Si queda 
+restringido, el navegador o la petición pueden fallar o devolver HTML de inicio de 
+sesión en lugar de JSON. 
+2.​ URL incorrecta o versión antigua: cada vez que cambias el código en Apps Script 
+y quieres que entre en vigor, debes crear una Nueva implementación (o actualizar 
+la implementación activa) y asegurarte de usar la URL terminada en /exec. 
+3.​ Nombre de las pestañas: el script busca exactamente las pestañas Inscritos (y 
+opcionalmente Resumen). Si renombraste la hoja en español o inglés y no coincide, 
+ss.getSheetByName() devuelve null. 
+4.​ Cabecera de Content-Type: si envías Content-Type: application/json, algunos 
+entornos o configuraciones disparan comprobaciones adicionales; usar "text/
+plain;charset=utf-8" y JSON.parse(e.postData.contents) en Apps Script es más 
+estable. 
+5.​ Bloqueos de red, extensiones o cuotas: bloqueadores de anuncios/scripts en el 
+navegador, falta de conexión o límites de ejecución de Google Apps Script 
+([VERIFICAR: qué comprobar] cuotas diarias de ejecución de Google Apps Script y 
+políticas vigentes de uso en tu cuenta de Google) pueden provocar errores de red o 
+respuesta inesperada. 
+ 
+ 
+ 
+ 
+ 
+ 
+1. Experiencia Completa Integrada en React (App.jsx) 
+A continuación integro la navegación, el héroe, la grilla de módulos y lecciones, el flujo de 
+registro por nombre conectado a Google Sheets y el espacio de lectura de lección con 
+guardado de progreso en localStorage. 
+ 
+JavaScript 
+ 
+// App.jsx 
+import React, { useEffect, useState } from "react"; 
+import { Navbar } from "./components/Navbar"; 
+import { Hero } from "./components/Hero"; 
+import { ModuleGrid } from "./components/ModuleGrid"; 
+import { Button } from "./components/Button"; 
+import "./tokens.css"; 
+
+import "./global.css"; 
+import "./App.css"; 
+ 
+const STORAGE_KEY = "course_user_profile_v1"; 
+const SCRIPT_URL = import.meta.env.VITE_SHEET_SCRIPT_URL || ""; 
+ 
+const NAV_LINKS = [ 
+  { label: "Beneficios", href: "#beneficios" }, 
+  { label: "Temario", href: "#modulos" }, 
+  { label: "Perfil", href: "#perfil" }, 
+  { label: "FAQ", href: "#faq" }, 
+]; 
+ 
+const HERO_STAGES = [ 
+  { 
+    title: "01. Celdas y Datos en Excel", 
+    desc: "Tablas, referencias, vectores y limpieza sin código.", 
+  }, 
+  { 
+    title: "02. Error, Gradiente y Redes", 
+    desc: "Regresión, 30 épocas visibles, neurona XOR y backward.", 
+  }, 
+  { 
+    title: "03. Puente a Python e IA", 
+    desc: "Colab, NumPy, Pandas, LLMs, RAG y agentes.", 
+  }, 
+]; 
+ 
+const BENEFITS = [ 
+  { 
+    num: "01", 
+    title: "Sin 'caja negra' ni muro de código", 
+    desc: "Separas primero la lógica de los algoritmos de la 
+sintaxis de programación para no saturarte.", 
+  }, 
+  { 
+    num: "02", 
+    title: "Matemáticas visibles celda por celda", 
+    desc: "Mueves pesos, sesgos y tasas de aprendizaje y ves cómo 
+baja el error sin cálculo simbólico pesado.", 
+  }, 
+
+  { 
+    num: "03", 
+    title: "Puente real a Python e IA moderna", 
+    desc: "Pasas de hojas auditables a Colab, scikit-learn, PyTorch, 
+Transformers, RAG y agentes.", 
+  }, 
+  { 
+    num: "04", 
+    title: "Práctica guiada y autoevaluación", 
+    desc: "Combinas explicaciones breves, plantillas en Excel, 
+gráficos y preguntas de cierre por módulo.", 
+  }, 
+]; 
+ 
+const COURSE_MODULES = [ 
+  { 
+    id: "m01", 
+    levelLabel: "BLOQUE I · NIVEL 00 · MÓDULO 0.1", 
+    title: "Fundamentos del Aprendizaje Automatizado", 
+    objective: "Diferenciar reglas fijas de modelos que ajustan 
+parámetros a partir de datos.", 
+    lessons: [ 
+      { 
+        id: "0.1.1", 
+        code: "LECCIÓN 0.1.1", 
+        title: "Historia y evolución de la IA", 
+        formatTag: "LECTURA + GUÍA", 
+        summary: 
+          "Recorre desde la estadística del siglo XIX hasta las 
+neuronas artificiales y los sistemas actuales. Entiende la línea 
+temporal clave sin memorizar fechas sueltas. Tendrás un marco claro 
+para ubicar cada técnica.", 
+        bullets: [ 
+          "De la estadística clásica y el cálculo manual al 
+perceptrón y la IA moderna.", 
+          "Cómo cambió la forma en que los sistemas detectan 
+patrones y deciden.", 
+        ], 
+        quiz: "¿Cuál es la diferencia esencial entre escribir una 
+regla explícita (como una condición SI) y entrenar un modelo a 
+partir de datos?", 
+
+      }, 
+      { 
+        id: "0.1.2", 
+        code: "LECCIÓN 0.1.2", 
+        title: "Algoritmo vs. Modelo", 
+        formatTag: "TABLA + EJEMPLO", 
+        summary: 
+          "Compara programar reglas explícitas frente a entrenar un 
+modelo que ajusta valores con ejemplos. Verás por qué las 
+condiciones fijas tienen límites ante patrones complejos. Sentarás 
+la base de qué significa aprender.", 
+        bullets: [ 
+          "Reglas fijas (SI / IF) frente a parámetros ajustados por 
+datos.", 
+          "Cuándo conviene una regla directa y cuándo entrenar un 
+modelo.", 
+        ], 
+        quiz: "¿Por qué una regla fija escrita a mano suele quedarse 
+corta cuando los datos tienen múltiples variables y ruido?", 
+      }, 
+    ], 
+  }, 
+  { 
+    id: "m22", 
+    levelLabel: "BLOQUE I · NIVEL 02 · MÓDULO 2.2", 
+    title: "Descenso del Gradiente (El Motor)", 
+    objective: "Simular 30 épocas paso a paso en Excel sin 
+referencias circulares.", 
+    lessons: [ 
+      { 
+        id: "2.2.1", 
+        code: "LECCIÓN 2.2.1", 
+        title: "Mover el parámetro y medir el cambio", 
+        formatTag: "EXCEL + GRÁFICO", 
+        summary: 
+          "Aprende a saber si subir o bajar un peso mejora o empeora 
+el error observando la curva de pérdida. Entenderás la dirección del 
+cambio sin cálculo diferencial formal. Sabrás leer hacia dónde baja 
+el error.", 
+        bullets: [ 
+
+          "Cómo cambia la pérdida al ajustar un parámetro 
+ligeramente.", 
+          "Lectura visual de la pendiente de la curva de error.", 
+        ], 
+        quiz: "Si al subir un parámetro la pérdida baja, ¿qué indica 
+eso sobre la dirección de ajuste?", 
+      }, 
+      { 
+        id: "2.2.2", 
+        code: "LECCIÓN 2.2.2", 
+        title: "Tasa de aprendizaje y 30 épocas visibles", 
+        formatTag: "SIMULADOR EXCEL", 
+        summary: 
+          "Descubre cómo la tasa de aprendizaje define el tamaño de 
+cada paso al actualizar parámetros. Simula 30 iteraciones fila por 
+fila sin referencias circulares. Verás caer el error de forma 
+auditable.", 
+        bullets: [ 
+          "Tamaño del paso controlado por la tasa de aprendizaje.", 
+          "Despliegue explícito de épocas fila por fila sin fórmulas 
+circulares.", 
+        ], 
+        quiz: "¿Qué ocurre en la curva de error si la tasa de 
+aprendizaje es demasiado grande?", 
+      }, 
+    ], 
+  }, 
+  { 
+    id: "m51", 
+    levelLabel: "BLOQUE II · NIVEL 05 · MÓDULO 5.1", 
+    title: "Python y Google Colab para Analistas", 
+    objective: "Trasladar lo visto en Excel a un cuaderno en la nube 
+sin fricción.", 
+    lessons: [ 
+      { 
+        id: "5.1.1", 
+        code: "LECCIÓN 5.1.1", 
+        title: "Primeros pasos en Google Colab", 
+        formatTag: "COLAB + NOTAS", 
+        summary: 
+
+          "Ejecuta código en el navegador sin instalar entornos 
+locales complejos ni pelear con configuraciones. Aprende a usar 
+celdas de texto y código y a leer errores básicos. Arranca en Python 
+con tu lógica previa.", 
+        bullets: [ 
+          "Celdas de código, variables simples y ejecución 
+secuencial en Colab.", 
+          "Cómo leer mensajes de error habituales sin bloquearte.", 
+        ], 
+        quiz: "¿Qué ventaja tiene empezar en Google Colab frente a 
+configurar todo en local cuando das tus primeros pasos en Python?", 
+      }, 
+    ], 
+  }, 
+]; 
+ 
+const FAQ_ITEMS = [ 
+  { 
+    q: "¿De verdad es gratis? ¿Piden tarjeta?", 
+    a: "Es gratuito y no pide tarjeta de crédito. Solo ingresas tu 
+nombre para entrar.", 
+  }, 
+  { 
+    q: "¿Necesito saber programar o matemáticas avanzadas?", 
+    a: "No. Empiezas en Excel con lógica y operaciones básicas antes 
+de pasar a Python.", 
+  }, 
+  { 
+    q: "¿Cómo se guarda mi nombre y mi avance?", 
+    a: "Tu perfil y lecciones completadas se guardan en este 
+navegador vía localStorage, y tu registro de ingreso se envía a una 
+hoja de Google Sheets.", 
+  }, 
+  { 
+    q: "¿Puedo avanzar a mi propio ritmo?", 
+    a: "Sí. Cada módulo tiene lecciones breves, ideas clave y una 
+pregunta de autoevaluación.", 
+  }, 
+  { 
+    q: "¿Qué pasa si falla la conexión al registrarme?", 
+
+    a: "El formulario muestra un aviso claro de error y te permite 
+reintentar sin perder lo que escribiste.", 
+  }, 
+]; 
+ 
+function loadSavedProfile() { 
+  try { 
+    const raw = localStorage.getItem(STORAGE_KEY); 
+    if (!raw) return null; 
+    const parsed = JSON.parse(raw); 
+    return { 
+      name: typeof parsed.name === "string" ? parsed.name : "", 
+      joinedAt: parsed.joinedAt || new Date().toISOString(), 
+      completedLessons: Array.isArray(parsed.completedLessons) 
+        ? parsed.completedLessons 
+        : [], 
+    }; 
+  } catch { 
+    return null; 
+  } 
+} 
+ 
+export default function App() { 
+  const [profile, setProfile] = useState(() => loadSavedProfile()); 
+  const [showRegisterModal, setShowRegisterModal] = useState(false); 
+  const [activeLesson, setActiveLesson] = useState(null); 
+ 
+  // Form state conectado a Google Sheets 
+  const [nameInput, setNameInput] = useState(""); 
+  const [regStatus, setRegStatus] = useState("idle"); // "idle" | 
+"loading" | "success" | "error" 
+  const [regMessage, setRegMessage] = useState(""); 
+ 
+  useEffect(() => { 
+    if (!profile) return; 
+    try { 
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(profile)); 
+    } catch { 
+      // Ignorar si localStorage no está disponible 
+    } 
+  }, [profile]); 
+
+ 
+  const handleRegisterSubmit = async (e) => { 
+    e.preventDefault(); 
+    const cleanName = nameInput.trim(); 
+ 
+    if (cleanName.length < 2) { 
+      setRegStatus("error"); 
+      setRegMessage("Escribe tu nombre (mínimo 2 caracteres)."); 
+      return; 
+    } 
+ 
+    if (!SCRIPT_URL) { 
+      setRegStatus("error"); 
+      setRegMessage("Falta configurar VITE_SHEET_SCRIPT_URL para 
+registrar en Google Sheets."); 
+      return; 
+    } 
+ 
+    setRegStatus("loading"); 
+    setRegMessage(""); 
+ 
+    const joinedAt = new Date().toISOString(); 
+ 
+    try { 
+      const response = await fetch(SCRIPT_URL, { 
+        method: "POST", 
+        headers: { "Content-Type": "text/plain;charset=utf-8" }, 
+        body: JSON.stringify({ 
+          name: cleanName, 
+          joinedAt, 
+          source: "curso-ia-excel-react", 
+        }), 
+      }); 
+ 
+      if (!response.ok) { 
+        throw new Error(`Error de red (${response.status})`); 
+      } 
+ 
+      const data = await response.json(); 
+      if (!data.ok) { 
+
+        throw new Error(data.error || "No se pudo guardar el 
+registro."); 
+      } 
+ 
+      const nextProfile = { 
+        name: cleanName, 
+        joinedAt, 
+        completedLessons: profile?.completedLessons || [], 
+      }; 
+ 
+      setProfile(nextProfile); 
+      setRegStatus("success"); 
+      setRegMessage(`Listo, ${cleanName}. Registro confirmado.`); 
+      setNameInput(""); 
+      setShowRegisterModal(false); 
+    } catch (err) { 
+      setRegStatus("error"); 
+      setRegMessage( 
+        err.message || "Error al enviar el registro. Revisa tu 
+conexión e intenta de nuevo." 
+      ); 
+    } 
+  }; 
+ 
+  const handleSelectLesson = (lesson) => { 
+    if (!profile?.name) { 
+      setShowRegisterModal(true); 
+      return; 
+    } 
+    setActiveLesson(lesson); 
+  }; 
+ 
+  const toggleLessonCompleted = (lessonId) => { 
+    if (!profile) return; 
+    setProfile((prev) => { 
+      const exists = prev.completedLessons.includes(lessonId); 
+      const updated = exists 
+        ? prev.completedLessons.filter((id) => id !== lessonId) 
+        : [...prev.completedLessons, lessonId]; 
+      return { ...prev, completedLessons: updated }; 
+    }); 
+
+  }; 
+ 
+  const completedIds = profile?.completedLessons || []; 
+ 
+  return ( 
+    <div className="app-shell"> 
+      <Navbar 
+        userName={profile?.name || ""} 
+        navLinks={NAV_LINKS} 
+        onOpenRegister={() => { 
+          setRegStatus("idle"); 
+          setRegMessage(""); 
+          setShowRegisterModal(true); 
+        }} 
+      /> 
+ 
+      <main className="app-main"> 
+        {activeLesson ? ( 
+          <section className="lesson-view"> 
+            <div className="container lesson-view__box"> 
+              <div className="lesson-view__topbar"> 
+                <Button 
+                  variant="secondary" 
+                  fullWidthMobile={false} 
+                  onClick={() => setActiveLesson(null)} 
+                > 
+                  ← Volver a módulos 
+                </Button> 
+ 
+                <Button 
+                  variant={completedIds.includes(activeLesson.id) ? 
+"secondary" : "primary"} 
+                  fullWidthMobile={false} 
+                  onClick={() => 
+toggleLessonCompleted(activeLesson.id)} 
+                > 
+                  {completedIds.includes(activeLesson.id) 
+                    ? "✓ Completada" 
+                    : "Marcar completada"} 
+                </Button> 
+              </div> 
+
+ 
+              <p className="lesson-view__code">{activeLesson.code}</
+p> 
+              <h1 className="lesson-
+view__title">{activeLesson.title}</h1> 
+              <p className="lesson-
+view__summary">{activeLesson.summary}</p> 
+ 
+              <ul className="lesson-view__list"> 
+                {activeLesson.bullets.map((item) => ( 
+                  <li key={item}>{item}</li> 
+                ))} 
+              </ul> 
+ 
+              <div className="lesson-view__quiz"> 
+                <h2>Autoevaluación del módulo</h2> 
+                <p>{activeLesson.quiz}</p> 
+              </div> 
+            </div> 
+          </section> 
+        ) : ( 
+          <> 
+            <Hero 
+              headline="Entiende la IA por dentro con Excel antes de 
+programar" 
+              subheadline="Un curso gratuito y visual desde datos en 
+celdas, regresión y descenso del gradiente hasta redes neuronales, 
+Python e IA moderna." 
+              primaryCtaLabel={profile?.name ? "Continuar en 
+módulos" : "Empezar gratis"} 
+              secondaryCtaLabel="Ver temario" 
+              stages={HERO_STAGES} 
+              onPrimaryClick={() => { 
+                if (profile?.name) { 
+                  
+document.getElementById("modulos")?.scrollIntoView({ behavior: 
+"smooth" }); 
+                } else { 
+                  setRegStatus("idle"); 
+                  setRegMessage(""); 
+                  setShowRegisterModal(true); 
+
+                } 
+              }} 
+            /> 
+ 
+            {profile?.name && ( 
+              <section className="status-banner"> 
+                <div className="container status-banner__inner"> 
+                  <span> 
+                    Alumno: <strong>{profile.name}</strong> · 
+Lecciones completadas:{" "} 
+                    <strong>{completedIds.length}</strong> 
+                  </span> 
+                </div> 
+              </section> 
+            )} 
+ 
+            <section id="beneficios" className="section-block"> 
+              <div className="container"> 
+                <p className="section-eyebrow">POR QUÉ ESTE MÉTODO</
+p> 
+                <h2 className="section-heading">4 beneficios clave</
+h2> 
+ 
+                <div className="benefits-grid"> 
+                  {BENEFITS.map((b) => ( 
+                    <article key={b.num} className="benefit-card"> 
+                      <span className="benefit-card__num">{b.num}</
+span> 
+                      <h3 className="benefit-card__title">{b.title}
+</h3> 
+                      <p className="benefit-card__desc">{b.desc}</p> 
+                    </article> 
+                  ))} 
+                </div> 
+              </div> 
+            </section> 
+ 
+            <ModuleGrid 
+              modules={COURSE_MODULES} 
+              completedIds={completedIds} 
+              onSelectLesson={handleSelectLesson} 
+
+            /> 
+ 
+            <section id="perfil" className="section-block section-
+block--alt"> 
+              <div className="container fit-grid"> 
+                <div className="fit-card fit-card--yes"> 
+                  <h2>Para quién SÍ es</h2> 
+                  <ul> 
+                    <li>Estudiantes o autodidactas sin base fuerte 
+de programación.</li> 
+                    <li>Personas que usan Excel y quieren entender 
+cómo aprende un modelo.</li> 
+                    <li>Quienes buscan un puente claro antes de 
+Python, LLMs o RAG.</li> 
+                  </ul> 
+                </div> 
+ 
+                <div className="fit-card fit-card--no"> 
+                  <h2>Para quién NO es</h2> 
+                  <ul> 
+                    <li>Quienes ya dominan cálculo, álgebra lineal y 
+Python/PyTorch.</li> 
+                    <li>Quienes solo buscan atajos rápidos de 
+prompts sin entender la base.</li> 
+                    <li>Quienes no quieren practicar en hojas de 
+cálculo antes del código.</li> 
+                  </ul> 
+                </div> 
+              </div> 
+            </section> 
+ 
+            <section id="registro-inline" className="section-block"> 
+              <div className="container register-inline"> 
+                <div> 
+                  <p className="section-eyebrow">ACCESO INMEDIATO</
+p> 
+                  <h2 className="section-heading">Entra solo con tu 
+nombre</h2> 
+                  <p className="register-inline__copy"> 
+                    Guarda tu avance localmente en este navegador y 
+registra tu entrada en la 
+
+                    hoja de inscritos. 
+                  </p> 
+                </div> 
+ 
+                <form onSubmit={handleRegisterSubmit} 
+className="inline-form" noValidate> 
+                  <label htmlFor="inline-name" className="sr-only"> 
+                    Tu nombre 
+                  </label> 
+                  <input 
+                    id="inline-name" 
+                    type="text" 
+                    value={nameInput} 
+                    onChange={(e) => setNameInput(e.target.value)} 
+                    placeholder="Escribe tu nombre" 
+                    disabled={regStatus === "loading"} 
+                    className="inline-form__input" 
+                  /> 
+                  <Button type="submit" variant="primary" 
+disabled={regStatus === "loading"}> 
+                    {regStatus === "loading" ? "Enviando..." : 
+"Registrarme"} 
+                  </Button> 
+ 
+                  {regStatus === "error" && regMessage && ( 
+                    <p role="alert" className="form-feedback form-
+feedback--error"> 
+                      {regMessage} 
+                    </p> 
+                  )} 
+                  {regStatus === "success" && regMessage && ( 
+                    <p role="status" className="form-feedback form-
+feedback--ok"> 
+                      {regMessage} 
+                    </p> 
+                  )} 
+                </form> 
+              </div> 
+            </section> 
+ 
+
+            <section id="faq" className="section-block section-
+block--alt"> 
+              <div className="container"> 
+                <p className="section-eyebrow">DUDAS COMUNES</p> 
+                <h2 className="section-heading">Preguntas 
+frecuentes</h2> 
+ 
+                <div className="faq-list"> 
+                  {FAQ_ITEMS.map((item) => ( 
+                    <details key={item.q} className="faq-item"> 
+                      <summary className="faq-item__q">{item.q}</
+summary> 
+                      <p className="faq-item__a">{item.a}</p> 
+                    </details> 
+                  ))} 
+                </div> 
+              </div> 
+            </section> 
+          </> 
+        )} 
+      </main> 
+ 
+      {showRegisterModal && ( 
+        <div 
+          className="modal-backdrop" 
+          role="dialog" 
+          aria-modal="true" 
+          aria-labelledby="modal-title" 
+        > 
+          <div className="modal-card"> 
+            <div className="modal-card__head"> 
+              <h2 id="modal-title">Registro rápido</h2> 
+              <button 
+                type="button" 
+                className="modal-card__close" 
+                aria-label="Cerrar ventana de registro" 
+                onClick={() => setShowRegisterModal(false)} 
+              > 
+                ✕ 
+              </button> 
+            </div> 
+
+ 
+            <form onSubmit={handleRegisterSubmit} className="modal-
+form" noValidate> 
+              <label htmlFor="modal-name" className="modal-
+form__label"> 
+                Tu nombre 
+              </label> 
+              <input 
+                id="modal-name" 
+                type="text" 
+                value={nameInput} 
+                onChange={(e) => setNameInput(e.target.value)} 
+                placeholder="Ej. Camila" 
+                disabled={regStatus === "loading"} 
+                className="inline-form__input" 
+              /> 
+ 
+              <Button type="submit" variant="primary" 
+disabled={regStatus === "loading"}> 
+                {regStatus === "loading" ? "Registrando..." : 
+"Empezar gratis"} 
+              </Button> 
+ 
+              {regStatus === "error" && regMessage && ( 
+                <p role="alert" className="form-feedback form-
+feedback--error"> 
+                  {regMessage} 
+                </p> 
+              )} 
+              {regStatus === "success" && regMessage && ( 
+                <p role="status" className="form-feedback form-
+feedback--ok"> 
+                  {regMessage} 
+                </p> 
+              )} 
+            </form> 
+          </div> 
+        </div> 
+      )} 
+ 
+      <footer className="footer"> 
+
+None‎
+        <div className="container footer__inner"> 
+          <span>IA sin Caja Negra · Excel a Python</span> 
+          <span>Avance en localStorage · Registro en Google Sheets</
+span> 
+        </div> 
+      </footer> 
+    </div> 
+  ); 
+} 
+ 
+2. Auditoría de Diseño Responsive (360px–414px, Tablet y Escritorio) 
+Al revisar la integración en pantallas estrechas (360px a 414px), tablet y escritorio, se 
+detectan 5 puntos que pueden romperse o generar mala UX: 
+ 
+1.​ Modal de registro sin scroll interno ni bloqueo de scroll del fondo en móviles 
+de 360px–414px: En pantallas cortas o con el teclado virtual abierto en iOS/Android, 
+un modal fijo sin max-height: 90dvh y overflow-y: auto puede recortar el botón de 
+envío o el mensaje de error. Además, el body detrás sigue desplazándose. 
+2.​ Barra superior (Navbar) con enlaces o marca ajustados en 360px: Si el texto de 
+marca y el botón hamburguesa no tienen min-width: 0 y flex-shrink: 0 en el botón, 
+un título largo puede apretar el botón táctil o forzar desbordamiento horizontal. 
+3.​ Elementos <details><summary> con palabras largas o mayúsculas: Un 
+<summary> sin min-height: 48px, line-height: 1.4 y overflow-wrap: anywhere 
+puede quedar difícil de tocar con el dedo o desbordar en 360px. 
+4.​ Vista de lección (lesson-view__topbar) en 360px: Dos botones horizontales (← 
+Volver a módulos y Marcar completada) en 360px con padding lateral se aprietan 
+o rompen línea de forma irregular si no se apilan o envuelven con flex-wrap: wrap y 
+ancho completo en móvil. 
+5.​ Formulario inline (inline-form) en tablet (768px–1023px): En register-inline, si el 
+input y el botón no se alinean bien en fila en pantallas medianas/grandes, se 
+desperdicia espacio o el botón queda desproporcionado. 
+3. Código Corregido (App.css y Ajuste en App.jsx) 
+A. Ajuste en App.jsx para bloquear el scroll del fondo al abrir el modal y enfocar el 
+input 
+Agrega este useEffect dentro de App.jsx: 
+JavaScript 
+ 
+useEffect(() => { 
+  if (!showRegisterModal) return; 
+  const previousOverflow = document.body.style.overflow; 
+
+None‎
+  document.body.style.overflow = "hidden"; 
+  return () => { 
+    document.body.style.overflow = previousOverflow; 
+  }; 
+}, [showRegisterModal]); 
+ 
+B. App.css Corregido (Mobile-First, 360px+, Tablet y Escritorio) 
+CSS 
+ 
+/* App.css */ 
+.app-shell { 
+  min-height: 100dvh; 
+  display: flex; 
+  flex-direction: column; 
+  width: 100%; 
+  max-width: 100vw; 
+  overflow-x: hidden; 
+} 
+ 
+.app-main { 
+  flex: 1; 
+  min-width: 0; 
+} 
+ 
+.status-banner { 
+  background-color: var(--bg-surface-elevated); 
+  border-bottom: 1px solid var(--border-subtle); 
+  padding-block: var(--space-3); 
+  font-size: var(--text-sm); 
+} 
+ 
+.status-banner__inner { 
+  display: flex; 
+  flex-wrap: wrap; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: var(--space-2); 
+} 
+ 
+
+.section-block { 
+  padding-block: clamp(2.25rem, 6vw, 4.25rem); 
+  border-bottom: 1px solid var(--border-subtle); 
+} 
+ 
+.section-block--alt { 
+  background-color: var(--bg-surface); 
+} 
+ 
+.section-eyebrow { 
+  margin: 0 0 var(--space-2); 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  color: var(--accent-secondary); 
+  letter-spacing: 0.08em; 
+} 
+ 
+.section-heading { 
+  margin: 0 0 var(--space-6); 
+  font-family: var(--font-display); 
+  font-size: var(--text-2xl); 
+  text-transform: uppercase; 
+  line-height: 1.1; 
+  overflow-wrap: break-word; 
+} 
+ 
+/* Beneficios */ 
+.benefits-grid { 
+  display: grid; 
+  grid-template-columns: 1fr; 
+  gap: var(--space-4); 
+} 
+ 
+.benefit-card { 
+  min-width: 0; 
+  background-color: var(--bg-surface); 
+  border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-sm); 
+  padding: var(--space-4); 
+} 
+ 
+
+.section-block--alt .benefit-card { 
+  background-color: var(--bg-canvas); 
+} 
+ 
+.benefit-card__num { 
+  display: inline-block; 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  font-weight: 700; 
+  color: var(--accent-primary); 
+  margin-bottom: var(--space-2); 
+} 
+ 
+.benefit-card__title { 
+  margin: 0 0 var(--space-2); 
+  font-size: var(--text-lg); 
+  line-height: 1.25; 
+} 
+ 
+.benefit-card__desc { 
+  margin: 0; 
+  font-size: var(--text-sm); 
+  color: var(--text-secondary); 
+} 
+ 
+/* Para quién es / NO es */ 
+.fit-grid { 
+  display: grid; 
+  grid-template-columns: 1fr; 
+  gap: var(--space-4); 
+} 
+ 
+.fit-card { 
+  min-width: 0; 
+  background-color: var(--bg-canvas); 
+  border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-sm); 
+  padding: var(--space-4); 
+} 
+ 
+.fit-card--yes { 
+
+  border-top: 3px solid var(--accent-primary); 
+} 
+ 
+.fit-card--no { 
+  border-top: 3px solid var(--accent-secondary); 
+} 
+ 
+.fit-card h2 { 
+  margin: 0 0 var(--space-3); 
+  font-size: var(--text-xl); 
+} 
+ 
+.fit-card ul { 
+  margin: 0; 
+  padding-left: 1.15rem; 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-2); 
+  color: var(--text-secondary); 
+  font-size: var(--text-sm); 
+} 
+ 
+/* Registro inline */ 
+.register-inline { 
+  display: grid; 
+  grid-template-columns: 1fr; 
+  gap: var(--space-6); 
+  align-items: center; 
+} 
+ 
+.register-inline__copy { 
+  margin: 0; 
+  color: var(--text-secondary); 
+  max-width: 50ch; 
+} 
+ 
+.inline-form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-3); 
+  min-width: 0; 
+
+  width: 100%; 
+} 
+ 
+.inline-form__input { 
+  width: 100%; 
+  min-width: 0; 
+  min-height: var(--tap-min); 
+  padding: 0.75rem 0.9rem; 
+  font-size: 1rem; /* Evita zoom automático en móvil */ 
+  color: var(--text-primary); 
+  background-color: var(--bg-input); 
+  border: 1px solid var(--border-strong); 
+  border-radius: var(--radius-sm); 
+} 
+ 
+.inline-form__input:focus { 
+  border-color: var(--accent-primary); 
+  outline: none; 
+} 
+ 
+.form-feedback { 
+  margin: 0; 
+  font-size: var(--text-sm); 
+  overflow-wrap: anywhere; 
+} 
+ 
+.form-feedback--error { 
+  color: #ff6b6b; 
+} 
+ 
+.form-feedback--ok { 
+  color: var(--accent-primary); 
+} 
+ 
+/* FAQ */ 
+.faq-list { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-3); 
+} 
+ 
+
+.faq-item { 
+  min-width: 0; 
+  background-color: var(--bg-canvas); 
+  border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-sm); 
+} 
+ 
+.faq-item__q { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: var(--space-3); 
+  min-height: var(--tap-min); 
+  padding: var(--space-3) var(--space-4); 
+  font-weight: 600; 
+  font-size: var(--text-base); 
+  line-height: 1.4; 
+  cursor: pointer; 
+  overflow-wrap: anywhere; 
+} 
+ 
+.faq-item__a { 
+  margin: 0; 
+  padding: 0 var(--space-4) var(--space-4); 
+  font-size: var(--text-sm); 
+  color: var(--text-secondary); 
+  line-height: 1.6; 
+} 
+ 
+/* Vista de lección */ 
+.lesson-view { 
+  padding-block: clamp(1.5rem, 5vw, 3rem); 
+} 
+ 
+.lesson-view__box { 
+  max-width: 76ch; 
+} 
+ 
+.lesson-view__topbar { 
+  display: flex; 
+  flex-direction: column; 
+
+  gap: var(--space-3); 
+  margin-bottom: var(--space-6); 
+} 
+ 
+.lesson-view__code { 
+  margin: 0 0 var(--space-2); 
+  font-family: var(--font-mono); 
+  font-size: var(--text-xs); 
+  color: var(--accent-secondary); 
+} 
+ 
+.lesson-view__title { 
+  margin: 0 0 var(--space-3); 
+  font-family: var(--font-display); 
+  font-size: clamp(1.75rem, 5vw, 2.75rem); 
+  line-height: 1.1; 
+  text-transform: uppercase; 
+  overflow-wrap: break-word; 
+} 
+ 
+.lesson-view__summary { 
+  margin: 0 0 var(--space-6); 
+  padding-left: var(--space-4); 
+  border-left: 3px solid var(--accent-primary); 
+  color: var(--text-secondary); 
+} 
+ 
+.lesson-view__list { 
+  margin: 0 0 var(--space-8); 
+  padding-left: 1.25rem; 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-2); 
+} 
+ 
+.lesson-view__quiz { 
+  background-color: var(--bg-surface); 
+  border: 1px solid var(--border-strong); 
+  border-radius: var(--radius-sm); 
+  padding: var(--space-4); 
+} 
+
+ 
+.lesson-view__quiz h2 { 
+  margin: 0 0 var(--space-2); 
+  font-size: var(--text-lg); 
+  color: var(--accent-primary); 
+} 
+ 
+.lesson-view__quiz p { 
+  margin: 0; 
+  color: var(--text-secondary); 
+} 
+ 
+/* Modal responsive con scroll seguro en pantallas cortas */ 
+.modal-backdrop { 
+  position: fixed; 
+  inset: 0; 
+  z-index: calc(var(--z-drawer) + 10); 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  padding: var(--space-4); 
+  background-color: rgba(0, 0, 0, 0.78); 
+  overflow-y: auto; 
+} 
+ 
+.modal-card { 
+  width: 100%; 
+  max-width: 440px; 
+  max-height: 90dvh; 
+  overflow-y: auto; 
+  min-width: 0; 
+  background-color: var(--bg-surface); 
+  border: 1px solid var(--border-strong); 
+  border-radius: var(--radius-sm); 
+  padding: var(--space-4); 
+} 
+ 
+.modal-card__head { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+
+  gap: var(--space-2); 
+  margin-bottom: var(--space-4); 
+} 
+ 
+.modal-card__head h2 { 
+  margin: 0; 
+  font-family: var(--font-display); 
+  font-size: var(--text-xl); 
+  text-transform: uppercase; 
+} 
+ 
+.modal-card__close { 
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center; 
+  width: var(--tap-min); 
+  height: var(--tap-min); 
+  flex-shrink: 0; 
+  background: transparent; 
+  border: 1px solid var(--border-subtle); 
+  border-radius: var(--radius-sm); 
+  color: var(--text-primary); 
+  font-size: var(--text-lg); 
+  cursor: pointer; 
+} 
+ 
+.modal-form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-3); 
+} 
+ 
+.modal-form__label { 
+  font-size: var(--text-sm); 
+  font-weight: 600; 
+} 
+ 
+/* Footer */ 
+.footer { 
+  border-top: 1px solid var(--border-subtle); 
+  padding-block: var(--space-6); 
+
+  font-size: var(--text-xs); 
+  color: var(--text-secondary); 
+} 
+ 
+.footer__inner { 
+  display: flex; 
+  flex-direction: column; 
+  gap: var(--space-2); 
+} 
+ 
+/* Tablet (≥ 768px) */ 
+@media (min-width: 768px) { 
+  .benefits-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+  } 
+ 
+  .fit-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: var(--space-6); 
+  } 
+ 
+  .register-inline { 
+    grid-template-columns: 1fr 1fr; 
+  } 
+ 
+  .inline-form { 
+    flex-direction: row; 
+    flex-wrap: wrap; 
+    align-items: flex-start; 
+  } 
+ 
+  .inline-form__input { 
+    flex: 1 1 200px; 
+  } 
+ 
+  .lesson-view__topbar { 
+    flex-direction: row; 
+    align-items: center; 
+    justify-content: space-between; 
+  } 
+ 
+
+  .footer__inner { 
+    flex-direction: row; 
+    align-items: center; 
+    justify-content: space-between; 
+  } 
+} 
+ 
+/* Escritorio (≥ 1024px) */ 
+@media (min-width: 1024px) { 
+  .benefits-grid { 
+    grid-template-columns: repeat(4, 1fr); 
+  } 
+} 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

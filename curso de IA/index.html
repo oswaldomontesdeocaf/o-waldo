@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="IA sin Caja Negra: entiende cómo funciona la Inteligencia Artificial por dentro usando Excel, sin programar. Curso gratuito, visual y paso a paso.">
+  <title>IA sin Caja Negra — De Cero a Redes Neuronales en Excel</title>
+  <meta property="og:title" content="IA sin Caja Negra — De Cero a Redes Neuronales en Excel">
+  <meta property="og:description" content="Entiende cómo funciona la Inteligencia Artificial por dentro usando Excel, sin programar. Curso gratuito, visual y paso a paso.">
+  <meta property="og:type" content="website">
+  <!-- PENDIENTE DE USUARIO: reemplazar con el dominio real de producción (ej. https://curso-ia.vercel.app) -->
+  <!-- PENDIENTE DE USUARIO: reemplazar TU_DOMINIO_REAL por tu dominio real (ej. https://curso-ia.vercel.app) -->
+  <meta property="og:url" content="https://TU_DOMINIO_REAL/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IA sin Caja Negra — De Cero a Redes Neuronales en Excel">
+  <meta name="twitter:description" content="Entiende cómo funciona la Inteligencia Artificial por dentro usando Excel, sin programar. Curso gratuito, visual y paso a paso.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- KaTeX — renderizado de ecuaciones y fórmulas matemáticas -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a class="navbar__brand" href="#top" aria-label="IA sin Caja Negra">
+        <span class="navbar__badge">AI//LAB</span>
+        <span class="navbar__title">EXCEL TO AI</span>
+      </a>
+      <div id="user-avatar" class="user-avatar" title="Usuario" hidden>
+        <span class="user-avatar__icon">👤</span>
+        <span class="user-avatar__name"></span>
+      </div>
+
+      <nav class="navbar__desktop-nav" aria-label="Navegación principal">
+        <a class="navbar__link" href="#modulos">Temario</a>
+        <a class="navbar__link" href="#laboratorio">Laboratorio</a>
+        <a class="navbar__link" href="#evaluaciones">Evaluaciones</a>
+        <a class="navbar__link" href="#recursos">Recursos</a>
+        <a class="navbar__link" href="#faq">FAQ</a>
+      </nav>
+
+      <div class="navbar__desktop-cta">
+        <button class="ui-btn ui-btn--primary ui-btn--cut" type="button" data-open-register>Empezar gratis</button>
+      </div>
+
+      <button class="navbar__burger" id="nav-burger" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Abrir menú">
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+
+    <div class="navbar__drawer" id="mobile-nav-drawer" hidden>
+      <div class="container navbar__drawer-inner">
+        <nav class="navbar__mobile-links" aria-label="Menú móvil">
+          <a class="navbar__mobile-link" href="#modulos">Temario</a>
+          <a class="navbar__mobile-link" href="#laboratorio">Laboratorio</a>
+          <a class="navbar__mobile-link" href="#evaluaciones">Evaluaciones</a>
+          <a class="navbar__mobile-link" href="#recursos">Recursos</a>
+          <a class="navbar__mobile-link" href="#faq">FAQ</a>
+        </nav>
+        <button class="ui-btn ui-btn--primary ui-btn--cut" type="button" data-open-register>Entrar con mi nombre</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main" id="contenido">
+    <!-- ============ VISTA LANDING ============ -->
+    <div id="landing-view">
+      <!-- HERO -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__grid-bg" aria-hidden="true"></div>
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="hero__eyebrow mono">ZERO CODE <span>·</span> VISUAL LAB <span>·</span> LEVELS 00–08</p>
+            <h1 class="hero__headline" id="hero-title">Entiende cómo funciona la <em>IA</em> por dentro <span class="hero__line">usando Excel y sin programar</span></h1>
+            <p class="hero__subheadline">Un curso <strong>gratuito</strong>, visual y paso a paso para dominar la lógica matemática y mecánica de la Inteligencia Artificial antes de enfrentarte al código. Entra solo con tu nombre y aprende viendo cada celda moverse.</p>
+
+            <div class="hero__actions">
+              <button class="ui-btn ui-btn--primary ui-btn--cut btn-lg" id="hero-cta" type="button" data-open-register>Empezar gratis ahora <span aria-hidden="true">↗</span></button>
+              <a class="ui-btn ui-btn--secondary btn-lg" href="#modulos">Ver temario</a>
+            </div>
+            <p class="hero__trust mono">100% GRATIS <span>·</span> SIN TARJETA <span>·</span> SIN INSTALAR PROGRAMAS</p>
+          </div>
+
+          <aside class="hero__panel" aria-label="Ruta visual del curso">
+            <div class="hero__panel-header mono">
+              <span>PIPELINE DE APRENDIZAJE</span>
+              <span class="hero__panel-tag">FREE ACCESS</span>
+            </div>
+            <ol class="hero__stages">
+              <li class="hero__stage">
+                <span class="hero__stage-num mono">01</span>
+                <div class="hero__stage-body"><strong>DATOS EN CELDAS</strong><span>Tablas, referencias, vectores y limpieza sin código.</span></div>
+              </li>
+              <li class="hero__stage">
+                <span class="hero__stage-num mono">02</span>
+                <div class="hero__stage-body"><strong>PESOS &amp; ERROR</strong><span>Regresión, MAE/MSE y 30 épocas visibles de gradiente.</span></div>
+              </li>
+              <li class="hero__stage">
+                <span class="hero__stage-num mono">03</span>
+                <div class="hero__stage-body"><strong>RETROPROPAGACIÓN</strong><span>La neurona, el XOR y el ciclo completo en Excel.</span></div>
+              </li>
+              <li class="hero__stage">
+                <span class="hero__stage-num mono">04</span>
+                <div class="hero__stage-body"><strong>PYTHON &amp; IA MODERNA</strong><span>Colab, LLMs, Transformers, RAG y agentes.</span></div>
+              </li>
+            </ol>
+            <div class="hero__panel-foot mono"><span class="dot"></span> 9 NIVELES <span>·</span> 20 MÓDULOS <span>·</span> 56 LECCIONES</div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- TICKER -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track mono">
+          <span>ZERO CODE</span><span class="ticker__star">✦</span><span>VISUAL LAB</span><span class="ticker__star">✦</span><span>EXCEL → NEURONAS</span><span class="ticker__star">✦</span><span>SIN CAJA NEGRA</span><span class="ticker__star">✦</span>
+          <span>ZERO CODE</span><span class="ticker__star">✦</span><span>VISUAL LAB</span><span class="ticker__star">✦</span><span>EXCEL → NEURONAS</span><span class="ticker__star">✦</span><span>SIN CAJA NEGRA</span><span class="ticker__star">✦</span>
+        </div>
+      </div>
+
+      <!-- ESTADO DEL ALUMNO -->
+      <section class="status-banner" id="status-banner" hidden>
+        <div class="container status-banner__inner">
+          <span class="mono">SESIÓN ACTIVA // <span id="user-avatar-status" class="user-avatar" hidden>👤</span> <strong id="status-name"></strong></span>
+          <span class="mono">PROGRESO <strong id="status-progress">0%</strong> <span class="status-banner__bar"><span id="status-bar-fill"></span></span></span>
+          <button class="status-banner__edit" type="button" id="edit-name">Editar nombre</button>
+        </div>
+      </section>
+
+      <!-- BENEFICIOS -->
+      <section class="section-block" id="beneficios" aria-labelledby="beneficios-title">
+        <div class="container">
+          <p class="section-eyebrow mono">POR QUÉ ESTE MÉTODO</p>
+          <h2 class="section-heading" id="beneficios-title">4 beneficios clave</h2>
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <span class="benefit-card__num mono">01</span>
+              <h3 class="benefit-card__title">Adiós a la “caja negra” y al bloqueo por el código</h3>
+              <p class="benefit-card__desc">Separa primero la lógica de los algoritmos de la sintaxis de programación. Entiendes qué hace cada modelo y por qué funciona antes de pasar a Python.</p>
+            </article>
+            <article class="benefit-card">
+              <span class="benefit-card__num mono">02</span>
+              <h3 class="benefit-card__title">Matemáticas visibles celda por celda</h3>
+              <p class="benefit-card__desc">Cambia pesos, sesgos y tasas de aprendizaje en Excel y observa en tiempo real cómo se ajusta una curva o cómo baja el error.</p>
+            </article>
+            <article class="benefit-card">
+              <span class="benefit-card__num mono">03</span>
+              <h3 class="benefit-card__title">Un puente real hacia la IA moderna</h3>
+              <p class="benefit-card__desc">Recorre desde la intuición de datos y regresión hasta la retropropagación en Excel y luego da el salto a Python, Colab, LLMs, RAG y agentes.</p>
+            </article>
+            <article class="benefit-card">
+              <span class="benefit-card__num mono">04</span>
+              <h3 class="benefit-card__title">Práctica guiada y autoevaluación</h3>
+              <p class="benefit-card__desc">Cada módulo combina explicaciones claras, materiales de apoyo, hojas interactivas y preguntas para comprobar que de verdad entendiste.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEMARIO -->
+      <section class="modules-section" id="modulos" aria-labelledby="modulos-title">
+        <div class="container">
+          <div class="modules-section__header">
+            <p class="section-eyebrow mono">CURRICULUM ARCHITECTURE</p>
+            <h2 class="section-heading" id="modulos-title">Temario: de la celda al agente</h2>
+            <p class="modules-section__lead">Dos bloques, nueve niveles y una ruta continua. Elige un bloque y despliega los niveles para ver sus módulos y lecciones.</p>
+            <div class="block-tabs" role="tablist" aria-label="Bloques del curso">
+              <button class="block-tab is-active" type="button" role="tab" aria-selected="true" data-block="bloque-1">BLOQUE I <span>Excel sin código</span></button>
+              <button class="block-tab" type="button" role="tab" aria-selected="false" data-block="bloque-2">BLOQUE II <span>Código e IA moderna</span></button>
+            </div>
+          </div>
+          <div id="registro-requerido" class="registro-requerido" hidden>
+            <div class="container">
+              <div class="registro-requerido__card">
+                <h2>🔒 Acceso restringido</h2>
+                <p>Para acceder al contenido del curso debes registrarte primero.</p>
+                <p>Escribe tu nombre y tu ciudad en el formulario de arriba y pulsa <strong>Desbloquear curso</strong>.</p>
+              </div>
+            </div>
+          </div>
+          <div id="levels-container" class="levels-list"></div>
+        </div>
+      </section>
+
+      <!-- PERFIL -->
+      <section class="section-block section-block--alt" id="perfil" aria-labelledby="perfil-title">
+        <div class="container">
+          <p class="section-eyebrow mono">TARGET // FIT</p>
+          <h2 class="section-heading" id="perfil-title">Para quién es (y para quién no)</h2>
+          <div class="fit-grid">
+            <article class="fit-card fit-card--yes">
+              <h3>SÍ es para ti</h3>
+              <ul>
+                <li>Estudiantes y autodidactas de 18 a 32 años que quieren entender cómo aprende una IA sin chocar con un muro de código.</li>
+                <li>Personas que ya saben usar Excel a nivel básico y quieren convertirlo en un laboratorio visual.</li>
+                <li>Quienes intentaron aprender IA antes y se frustraron con cursos que saltaban directo a Python o a matemáticas densas.</li>
+                <li>Quienes buscan una ruta completa hasta Python, LLMs, RAG y agentes.</li>
+              </ul>
+            </article>
+            <article class="fit-card fit-card--no">
+              <h3>NO es para ti</h3>
+              <ul>
+                <li>Quienes ya dominan cálculo diferencial, álgebra lineal y Python/PyTorch y buscan investigación avanzada.</li>
+                <li>Quienes solo quieren un atajo de 20 minutos para copiar prompts sin entender cómo funcionan los modelos.</li>
+                <li>Quienes esperan un entorno de código desde el minuto uno y no quieren construir modelos en hojas de cálculo.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- REGISTRO INLINE -->
+      <section class="section-block" id="registro-inline" aria-labelledby="registro-title">
+        <div class="container register-inline">
+          <div>
+            <p class="section-eyebrow mono">ACCESO INMEDIATO</p>
+            <h2 class="section-heading" id="registro-title">Entra solo con tu nombre</h2>
+            <p class="register-inline__copy">Sin correos, sin contraseñas y sin tarjeta. Tu avance se guarda en este navegador para que puedas retomar cuando quieras.</p>
+          </div>
+          <form class="inline-form" id="inline-form" novalidate>
+            <label class="sr-only" for="inline-name">Tu nombre</label>
+            <input class="inline-form__input" id="inline-name" name="name" type="text" placeholder="Escribe tu nombre" autocomplete="name" maxlength="80" required>
+            <label class="sr-only" for="inline-city">¿De dónde eres?</label>
+            <input class="inline-form__input" id="inline-city" name="city" type="text" placeholder="Tu ciudad o país" autocomplete="city" maxlength="80" required>
+            <label class="sr-only" for="inline-genero">Género</label>
+            <select class="inline-form__input" id="inline-genero" name="genero">
+              <option value="otro">Seleccionar género</option>
+              <option value="hombre">Hombre</option>
+              <option value="mujer">Mujer</option>
+            </select>
+            <button class="ui-btn ui-btn--primary ui-btn--cut" type="submit">Desbloquear curso</button>
+            <p class="form-feedback" id="inline-feedback" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section-block section-block--alt" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <p class="section-eyebrow mono">DUDAS COMUNES</p>
+          <h2 class="section-heading" id="faq-title">Preguntas frecuentes</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-item__q">¿De verdad es gratis? ¿Piden tarjeta?</summary>
+              <p class="faq-item__a">Sí, es gratuito y no pide tarjeta de crédito. Solo escribes tu nombre para entrar al contenido completo.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__q">¿Necesito saber programar o tener matemáticas avanzadas?</summary>
+              <p class="faq-item__a">No. El Bloque I está diseñado para personas sin experiencia previa en programación ni base matemática avanzada. Solo necesitas saber abrir Excel y hacer operaciones básicas.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__q">¿Por qué aprender IA en Excel si en el mundo real se usa Python?</summary>
+              <p class="faq-item__a">Porque aprender un lenguaje y la lógica matemática de un algoritmo al mismo tiempo genera saturación. En Excel ves cada paso en celdas y gráficos; cuando llegas a Python, el código ya tiene sentido.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__q">¿Cómo funciona el registro si solo me pide el nombre?</summary>
+              <p class="faq-item__a">Escribes tu nombre y accedes al instante. Tu perfil y tus lecciones completadas se guardan en este navegador (localStorage), así que no esperes sincronización automática entre dispositivos.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__q">¿Cuánto tiempo me toma completar el curso?</summary>
+              <p class="faq-item__a">Depende de tu ritmo y de qué tan a fondo hagas cada hoja y ejercicio. Puedes avanzar módulo a módulo a tu propio paso, sin presiones.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- LABORATORIO -->
+      <section class="section-block" id="laboratorio" aria-labelledby="lab-title">
+        <div class="container">
+          <p class="section-eyebrow mono">LAB // SIMULACIONES INTERACTIVAS</p>
+          <h2 class="section-heading" id="lab-title">Laboratorio: haz que los números se muevan</h2>
+          <p class="section-lead">Mueve los controles y observa qué ocurre. Cada simulación replica con JavaScript lo que luego harás a mano en Excel o en Python.</p>
+          <div class="lab-layout">
+            <div class="lab-menu" id="lab-menu" role="tablist" aria-label="Simulaciones"></div>
+            <div class="lab-panel" id="lab-panel"></div>
+          </div>
+          <div class="material-strip">
+            <span class="mono">MATERIALES DESCARGABLES</span>
+            <a href="assets/excel/plantilla_base.xlsx" download>↧ Plantilla base .xlsx</a>
+            <a href="assets/excel/regresion_lineal.xlsx" download>↧ Regresión lineal .xlsx</a>
+            <a href="assets/excel/descenso_gradiente_30_epocas.xlsx" download>↧ 30 épocas .xlsx</a>
+            <a href="assets/excel/neurona_forward.xlsx" download>↧ Neurona forward .xlsx</a>
+            <a href="assets/datos/regresion.csv" download>↧ regresion.csv</a>
+            <a href="assets/datos/xor.csv" download>↧ xor.csv</a>
+            <a href="assets/datos/kmeans.csv" download>↧ kmeans.csv</a>
+            <a href="assets/datos/clasificacion.csv" download>↧ clasificacion.csv</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- EVALUACIONES -->
+      <section class="section-block section-block--alt" id="evaluaciones" aria-labelledby="examenes-title">
+        <div class="container">
+          <p class="section-eyebrow mono">EVALUACIÓN // COMPROBÁ TU COMPRENSIÓN</p>
+          <h2 class="section-heading" id="examenes-title">Evaluaciones autocorregibles</h2>
+          <p class="section-lead">Un cuestionario corto por módulo y un examen final. Puedes repetirlos las veces que quieras: tu mejor nota queda guardada en este navegador.</p>
+          <div class="exam-layout">
+            <div class="exam-list" id="exam-list"></div>
+            <div class="exam-panel" id="exam-panel"><p class="exam-empty">Selecciona una evaluación para empezar.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECURSOS -->
+      <section class="section-block" id="recursos" aria-labelledby="recursos-title">
+        <div class="container">
+          <p class="section-eyebrow mono">BIBLIOTECA // LECTURAS · VIDEOS · HERRAMIENTAS</p>
+          <h2 class="section-heading" id="recursos-title">Recursos para seguir aprendiendo</h2>
+          <p class="section-lead">Materiales seleccionados por lección, agrupados por tipo. Los enlaces se abren en una pestaña nueva.</p>
+          <div class="filter-chips" id="resource-filters" role="group" aria-label="Filtrar recursos">
+            <button class="filter-chip is-active" type="button" data-filter="todos">Todos</button>
+            <button class="filter-chip" type="button" data-filter="lectura">Lecturas</button>
+            <button class="filter-chip" type="button" data-filter="video">Videos</button>
+            <button class="filter-chip" type="button" data-filter="herramienta">Herramientas</button>
+            <button class="filter-chip" type="button" data-filter="sitio">Sitios y documentación</button>
+            <button class="filter-chip" type="button" data-filter="descarga">Plantillas y datos</button>
+          </div>
+          <div class="resource-grid" id="resource-grid"></div>
+          <h3 class="subheading" id="galeria-title">Infografías e ilustraciones del curso</h3>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- CIERRE -->
+      <section class="final-cta" aria-labelledby="cta-title">
+        <div class="container final-cta__inner">
+          <p class="section-eyebrow mono">ÚLTIMO PASO // CERO FRICCIÓN</p>
+          <h2 class="final-cta__title" id="cta-title">Tu primera neurona empieza con una celda.</h2>
+          <button class="ui-btn ui-btn--primary ui-btn--cut btn-lg" type="button" data-open-register>Entrar con mi nombre <span aria-hidden="true">↗</span></button>
+          <p class="final-cta__note mono">Solo nombre · Avance guardado en este dispositivo · Sin tarjeta</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ VISTA LECCIÓN ============ -->
+    <section class="lesson-view" id="lesson-view" hidden aria-labelledby="lesson-title">
+      <div class="container lesson-view__box">
+        <div class="lesson-view__topbar">
+          <button class="ui-btn ui-btn--secondary" type="button" id="lesson-back">← Temario</button>
+          <button class="ui-btn ui-btn--primary ui-btn--cut" type="button" id="lesson-complete">Marcar como completada</button>
+        </div>
+        <p class="lesson-view__breadcrumb mono" id="lesson-breadcrumb"></p>
+        <p class="lesson-view__code mono" id="lesson-code"></p>
+        <h1 class="lesson-view__title" id="lesson-title"></h1>
+        <p class="lesson-view__summary" id="lesson-summary"></p>
+
+        <div class="lesson-tabs" id="lesson-tabs" role="tablist" aria-label="Secciones de la lección">
+          <button type="button" class="lesson-tab is-active" data-tab="concepto" role="tab" aria-selected="true">Concepto</button>
+          <button type="button" class="lesson-tab" data-tab="ejemplo" role="tab" aria-selected="false">Ejemplo y términos</button>
+          <button type="button" class="lesson-tab" data-tab="ejercicio" role="tab" aria-selected="false">Ejercicio</button>
+          <button type="button" class="lesson-tab" data-tab="laboratorio" role="tab" aria-selected="false">Laboratorio</button>
+          <button type="button" class="lesson-tab" data-tab="evaluacion" role="tab" aria-selected="false">Evaluación</button>
+          <button type="button" class="lesson-tab" data-tab="recursos" role="tab" aria-selected="false">Recursos</button>
+          <button type="button" class="lesson-tab" data-tab="visual" role="tab" aria-selected="false">Visual</button>
+        </div>
+
+        <div class="lesson-panel" id="panel-concepto">
+          <div class="lesson-view__block">
+            <h2 class="lesson-view__h2">Ideas clave</h2>
+            <ul class="lesson-view__list" id="lesson-bullets"></ul>
+          </div>
+          <div class="prose" id="lesson-concept-text"></div>
+          <div class="lesson-view__material" id="lesson-material" hidden>
+            <span class="mono">MATERIAL DE APOYO</span>
+            <p id="lesson-material-text"></p>
+            <p class="lesson-view__hint mono">Descarga las plantillas y datasets desde la sección Laboratorio de la página principal.</p>
+          </div>
+          <div class="lesson-view__quiz">
+            <h2 class="lesson-view__h2">Autoevaluación reflectiva</h2>
+            <p class="lesson-view__question" id="lesson-quiz"></p>
+            <label class="sr-only" for="quiz-answer">Escribe tu respuesta</label>
+            <textarea id="quiz-answer" class="lesson-view__answer" rows="4" placeholder="Escribe tu respuesta antes de revelar los puntos clave..."></textarea>
+            <button class="ui-btn ui-btn--secondary" type="button" id="quiz-reveal">Revelar puntos clave</button>
+            <div class="lesson-view__reveal" id="quiz-reveal-box" hidden>
+              <p class="mono">PUNTOS CLAVE</p>
+              <ul id="quiz-points"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="lesson-panel" id="panel-ejemplo" hidden>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2">La regla en una línea</h2><ul class="lesson-view__list" id="lesson-mechanics"></ul></div>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2">Ejemplo paso a paso</h2><h3 class="lesson-subtitle" id="lesson-example-title"></h3><ol class="steps-list" id="lesson-example-steps"></ol><p class="callout" id="lesson-example-result"></p></div>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2">Glosario</h2><dl class="term-list" id="lesson-terms"></dl></div>
+        </div>
+
+        <div class="lesson-panel" id="panel-ejercicio" hidden>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2" id="lesson-exercise-title"></h2><p id="lesson-exercise-goal"></p><ol class="steps-list" id="lesson-exercise-steps"></ol><p class="callout" id="lesson-exercise-deliverable"></p></div>
+        </div>
+
+        <div class="lesson-panel" id="panel-laboratorio" hidden>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2" id="lesson-lab-title"></h2><h3 class="lesson-subtitle">En Excel</h3><ol class="steps-list" id="lesson-lab-excel"></ol><h3 class="lesson-subtitle">En Python / Colab</h3><div class="code-block" id="lesson-lab-colab"></div></div>
+          <button class="ui-btn ui-btn--primary ui-btn--cut" type="button" id="lesson-open-sim" hidden>Abrir simulación relacionada ↗</button>
+        </div>
+
+        <div class="lesson-panel" id="panel-evaluacion" hidden>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2">Comprueba lo que aprendiste</h2><div id="lesson-eval"></div></div>
+        </div>
+
+        <div class="lesson-panel" id="panel-recursos" hidden>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2">Lecturas, videos, herramientas y sitios</h2><div id="lesson-resources" class="resource-grid lesson-resources"></div></div>
+        </div>
+
+        <div class="lesson-panel" id="panel-visual" hidden>
+          <div class="lesson-view__block"><h2 class="lesson-view__h2">Ilustración del concepto</h2><figure class="visual-figure"><div id="lesson-visual-img" class="visual-img"></div><figcaption>Infografía original del curso · pulsa para ampliar</figcaption></figure></div>
+        </div>
+
+        <nav class="lesson-nav" aria-label="Navegación entre lecciones">
+          <button class="ui-btn ui-btn--secondary" type="button" id="lesson-prev">← Anterior</button>
+          <button class="ui-btn ui-btn--secondary" type="button" id="lesson-next">Siguiente →</button>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ MODAL REGISTRO ============ -->
+  <div class="modal-backdrop" id="register-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-card__head">
+        <h2 id="modal-title">Registro rápido</h2>
+        <button class="modal-card__close" type="button" id="modal-close" aria-label="Cerrar ventana de registro">✕</button>
+      </div>
+      <form class="modal-form" id="modal-form" novalidate>
+        <label class="modal-form__label" for="modal-name">¿Cómo te llamas?</label>
+        <input class="inline-form__input" id="modal-name" type="text" placeholder="Escribe tu nombre" autocomplete="name" maxlength="80" required>
+        <label class="modal-form__label" for="modal-city">¿De dónde eres?</label>
+        <input class="inline-form__input" id="modal-city" type="text" placeholder="Ej. CTG, Cartagena" autocomplete="city" maxlength="80" required>
+        <label class="modal-form__label" for="modal-genero">Género</label>
+        <select class="inline-form__input" id="modal-genero" name="genero">
+          <option value="otro">Seleccionar género</option>
+          <option value="hombre">Hombre</option>
+          <option value="mujer">Mujer</option>
+        </select>
+        <p class="modal-form__help">Solo pedimos tu nombre. Tu avance queda guardado en este navegador.</p>
+        <button class="ui-btn ui-btn--primary ui-btn--cut" id="modal-submit" type="submit">Desbloquear curso</button>
+        <p class="form-feedback" id="modal-feedback" role="status" hidden></p>
+      </form>
+      <div class="modal-success" id="modal-success" hidden>
+        <p class="modal-success__badge mono">ACCESO ACTIVADO</p>
+        <h3>BIENVENIDO, <span id="success-name"></span></h3>
+        <p>Tu nombre y tu progreso quedan guardados en este navegador y dispositivo.</p>
+        <button class="ui-btn ui-btn--primary ui-btn--cut" type="button" id="go-first-lesson">Ir a la lección 0.1.1</button>
+        <button class="ui-btn ui-btn--ghost" type="button" id="success-edit">Editar mi nombre</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>IA sin Caja Negra · Excel → Python · Curso gratuito</span>
+      <span class="mono">Avance en localStorage · Registro opcional en Google Sheets</span>
+      <nav class="footer__legal" style="margin-top:var(--space-2); display:flex; gap:var(--space-3); flex-wrap:wrap;">
+        <a href="privacidad.html" style="color:var(--accent-secondary); text-decoration:none; font-size:var(--text-xs);">Privacidad</a>
+        <span style="color:var(--text-muted);">·</span>
+        <a href="terminos.html" style="color:var(--accent-secondary); text-decoration:none; font-size:var(--text-xs);">Términos</a>
+        <span style="color:var(--text-muted);">·</span>
+        <a href="mailto:montesdeocaflorezoswaldodejesu@gmail.com" style="color:var(--accent-secondary); text-decoration:none; font-size:var(--text-xs);">Contacto</a>
+      </nav>
+    </div>
+    <div class="footer__creator">
+      <span class="footer__creator-label">Creado por:</span>
+      <strong class="footer__creator-name">El Jinete — Oswaldo Montes de Oca</strong>
+      <span class="footer__creator-year">2026 · Estudiante de IQ</span>
+      <div class="footer__creator-social">
+        <a href="https://www.instagram.com/oswaldomontesq" target="_blank" rel="noopener" class="footer__creator-link">Instagram</a>
+        <span class="footer__creator-sep">·</span>
+        <a href="https://www.facebook.com/share/14sTQmgPb3Z/" target="_blank" rel="noopener" class="footer__creator-link">Facebook</a>
+      </div>
+      <button class="ui-btn ui-btn--ghost ui-btn--cut" type="button" id="btn-stats" hidden style="margin-top:var(--space-3); font-size:var(--text-xs); padding:0.4rem 0.8rem;">Ver visitantes</button>
+    </div>
+
+    <!-- Panel de estadísticas de visitantes (solo para el creador) -->
+    <div class="stats-panel" id="stats-panel" hidden>
+      <div class="stats-card">
+        <button class="stats-close" id="stats-close" type="button" aria-label="Cerrar">✕</button>
+        <h3 class="stats-title">Visitantes registrados</h3>
+        <div class="stats-summary">
+          <div class="stats-item">
+            <span class="stats-value" id="stats-total">0</span>
+            <span class="stats-label">Total de visitas</span>
+          </div>
+          <div class="stats-item">
+            <span class="stats-value" id="stats-paises">0</span>
+            <span class="stats-label">Lugares distintos</span>
+          </div>
+        </div>
+        <div class="stats-list" id="stats-list">
+          <!-- Se llenará con JS -->
+        </div>
+        <p class="stats-note" id="stats-note" hidden>Cargando visitantes...</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Marca de agua del creador -->
+  <div class="watermark" aria-hidden="true">
+    <div class="watermark__row">
+      <span class="watermark__text">El Jinete</span>
+      <span class="watermark__text">Oswaldo Montes de Oca · 2026</span>
+      <span class="watermark__text">Estudiante de IQ</span>
+    </div>
+  </div>
+
+  <!-- KaTeX — renderizado de ecuaciones y fórmulas -->
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer>
+    document.addEventListener("DOMContentLoaded", () => {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: "\[", right: "\]", display: true },
+          { left: "\\(", right: "\\)", display: false },
+          { left: "$$", right: "$$", display: true },
+          { left: "\\begin{", right: "\\end{", display: true }
+        ],
+        throwOnError: false
+      });
+    });
+  </script>
+
+  <!-- ⚙️ CONFIGURACIÓN: PENDIENTE DE USUARIO — pegar aquí la URL del despliegue de Google Apps Script (doPost) si se quiere sincronizar con Google Sheets. Dejar vacío = solo registro local en localStorage. -->
+  <script>
+    window.SHEET_SCRIPT_URL = "";
+  </script>
+
+  <script src="curriculum.js"></script>
+  <script src="content-1.js"></script>
+  <script src="content-expansion-1.js"></script>
+  <script src="content-expansion-2.js"></script>
+  <script src="content-expansion-3.js"></script>
+  <script src="content-expansion-4.js"></script>
+  <script src="content-expansion-5.js"></script>
+  <script src="content-expansion-6.js"></script>
+  <script src="content-expansion-7.js"></script>
+  <script src="content-expansion-8.js"></script>
+  <script src="content-expansion-9.js"></script>
+  <script src="content-expansion-10.js"></script>
+  <script src="content-2.js"></script>
+  <script src="content-3.js"></script>
+  <script src="content-expansion-11.js"></script>
+  <script src="content-expansion-12.js"></script>
+  <script src="content-expansion-13.js"></script>
+  <script src="content-expansion-14.js"></script>
+  <script src="content-expansion-15.js"></script>
+  <script src="content-expansion-16.js"></script>
+  <script src="content-expansion-17.js"></script>
+  <script src="content-expansion-18.js"></script>
+  <script src="content-expansion-19.js"></script>
+  <script src="content-expansion-20.js"></script>
+  <script src="content-expansion-21.js"></script>
+  <script src="content-expansion-22.js"></script>
+  <script src="content-expansion-23.js"></script>
+  <script src="svg-assets.js"></script>
+  <script src="simuladores.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
